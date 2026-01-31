@@ -1,0 +1,303 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "section_video_banner_GcD46R": {
+      "type": "section-video-banner",
+      "name": "Video Banner",
+      "settings": {
+        "video_shopify": "shopify://files/videos/5823583-uhd_3840_2160_24fps.mp4",
+        "video_url": "",
+        "video_overlay_opacity": 10,
+        "video_height": "medium",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "mobile_content_alignment": "center",
+        "show_text_box": true,
+        "color_scheme": "scheme-1"
+      }
+    },
+    "featured_collection": {
+      "type": "featured-collection",
+      "blocks": {
+        "collection_NgL4jU": {
+          "type": "collection",
+          "settings": {
+            "collection": "frontpage",
+            "tab_label": ""
+          }
+        },
+        "collection_PjfkNx": {
+          "type": "collection",
+          "settings": {
+            "collection": "seasonal-edit",
+            "tab_label": ""
+          }
+        },
+        "collection_BHbC3t": {
+          "type": "collection",
+          "settings": {
+            "collection": "home-office",
+            "tab_label": ""
+          }
+        },
+        "collection_fMwLAy": {
+          "type": "collection",
+          "settings": {
+            "collection": "living-essentials",
+            "tab_label": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_NgL4jU",
+        "collection_PjfkNx",
+        "collection_BHbC3t",
+        "collection_fMwLAy"
+      ],
+      "settings": {
+        "title": "Featured products",
+        "heading_size": "h2",
+        "products_to_show": 8,
+        "columns_desktop": 4,
+        "columns_mobile": "2",
+        "full_width": false,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "enable_desktop_slider": false,
+        "color_scheme": "scheme-1",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "swipe_on_mobile": false,
+        "padding_top": 44,
+        "padding_bottom": 36
+      }
+    },
+    "collection_grid_G86ycq": {
+      "type": "collection-grid",
+      "blocks": {
+        "collection_NmykiN": {
+          "type": "collection",
+          "settings": {
+            "collection": "home-office",
+            "custom_image": "shopify://shop_images/Your_paragraph_text_9.png",
+            "description": "",
+            "button_label": "Shop Now"
+          }
+        },
+        "collection_DaXNVy": {
+          "type": "collection",
+          "settings": {
+            "collection": "seasonal-edit",
+            "custom_image": "shopify://shop_images/Your_paragraph_text_10.png",
+            "description": "",
+            "button_label": "Shop Now"
+          }
+        },
+        "collection_j9fN9f": {
+          "type": "collection",
+          "settings": {
+            "collection": "bedroom-retreat",
+            "custom_image": "shopify://shop_images/Your_paragraph_text_12.png",
+            "description": "",
+            "button_label": "Shop Now"
+          }
+        },
+        "collection_Qxwhit": {
+          "type": "collection",
+          "settings": {
+            "collection": "kitchen-dining",
+            "custom_image": "shopify://shop_images/Your_paragraph_text_13.png",
+            "description": "",
+            "button_label": "Shop Now"
+          }
+        }
+      },
+      "block_order": [
+        "collection_NmykiN",
+        "collection_DaXNVy",
+        "collection_j9fN9f",
+        "collection_Qxwhit"
+      ],
+      "name": "Collection Grid",
+      "settings": {
+        "heading": "Shop by Collection",
+        "subheading": "Curated collections for every space"
+      }
+    },
+    "velocity_marquee_rjjjhQ": {
+      "type": "velocity-marquee",
+      "name": "Velocity Marquee",
+      "settings": {
+        "marquee_text": "Scandinavian Luxury • Timeless Design • Curated Living •",
+        "section_height": 40,
+        "bg_color": "#c3ff87",
+        "text_color": "#004b1a",
+        "font_size_desktop": 80,
+        "font_size_mobile": 48,
+        "base_speed": 1
+      }
+    },
+    "hero_banner_e39Myb": {
+      "type": "hero-banner",
+      "name": "Hero Banner",
+      "settings": {
+        "layout": "image-right",
+        "image": "shopify://shop_images/desks-natural-polish-on-mango-wood-spartan-compact-writing-desk-sale-46540975898915.webp",
+        "heading": "Curate your sanctuary with intention.",
+        "subheading": "Thoughtfully crafted Scandinavian accessories that transform everyday spaces into places of calm and clarity. Each piece is carefully chosen to bring balance to your home, blending timeless design with purposeful function.",
+        "cta_text": "Explore the Collection",
+        "cta_link": "shopify://collections",
+        "background_color": "#fbfbd3",
+        "heading_color": "#0036f3",
+        "subheading_color": "#0036f3",
+        "button_bg_color": "#0036f3",
+        "button_text_color": "#fafff5",
+        "button_hover_bg": "#fbe8d3",
+        "button_hover_text": "#004b1a"
+      }
+    },
+    "hero_banner_Yz699K": {
+      "type": "hero-banner",
+      "name": "Hero Banner",
+      "settings": {
+        "layout": "image-left",
+        "image": "shopify://shop_images/GUEST_70101246-d09e-418d-84c6-edf58f4e5104.avif",
+        "heading": "Where function meets stillness.",
+        "subheading": "Each piece is selected for its ability to simplify, elevate, and inspire quieter living. We believe that true luxury lies not in excess, but in restraint—in choosing objects that serve both your practical needs and your emotional well-being.",
+        "cta_text": "Explore the Collection",
+        "cta_link": "shopify://collections/bedroom-retreat",
+        "background_color": "#e7ffbe",
+        "heading_color": "#004b1a",
+        "subheading_color": "#004b1a",
+        "button_bg_color": "#004b1a",
+        "button_text_color": "#fafff5",
+        "button_hover_bg": "#fbe8d3",
+        "button_hover_text": "#004b1a"
+      }
+    },
+    "hero_banner_jzpXyc": {
+      "type": "hero-banner",
+      "name": "Hero Banner",
+      "settings": {
+        "layout": "image-right",
+        "image": "shopify://shop_images/66569033875486.jpg",
+        "heading": "This season: The art of less.",
+        "subheading": "Our Winter Edit brings warmth through minimalism—textured linens, muted tones, and timeless forms. As the days grow shorter, we turn inward, seeking comfort in simplicity and beauty in the understated.",
+        "cta_text": "Explore the Collection",
+        "cta_link": "shopify://collections/living-essentials",
+        "background_color": "#fbe8d3",
+        "heading_color": "#631b41",
+        "subheading_color": "#631b41",
+        "button_bg_color": "#631b41",
+        "button_text_color": "#fafff5",
+        "button_hover_bg": "#fbe8d3",
+        "button_hover_text": "#004b1a"
+      }
+    },
+    "social_proof_carousel_PqYNTT": {
+      "type": "social-proof-carousel",
+      "blocks": {
+        "image_Wikbaf": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/519i-3AQHgL._SX679.jpg"
+          }
+        },
+        "image_NEBpbm": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/2_-_2024-12-14T164233.668_800x_9b5c0360-3638-447f-aace-e0a98482c841.webp"
+          }
+        },
+        "image_X7iJmt": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/desks-natural-polish-on-mango-wood-spartan-compact-writing-desk-sale-46540975898915.webp"
+          }
+        },
+        "image_wRYRcw": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Charcoal_Gingham_Euro_Stack.webp"
+          }
+        },
+        "image_Y47GPf": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/2025-floating-shelf-2-27-1000x1000.webp"
+          }
+        },
+        "image_hey6Cw": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/D2026A1-Student-Finch_41_web.jpg"
+          }
+        },
+        "image_4YqyzA": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/il_1588xN.7062685300_4ior.avif"
+          }
+        }
+      },
+      "block_order": [
+        "image_Wikbaf",
+        "image_NEBpbm",
+        "image_X7iJmt",
+        "image_wRYRcw",
+        "image_Y47GPf",
+        "image_hey6Cw",
+        "image_4YqyzA"
+      ],
+      "name": "Social Proof Carousel",
+      "settings": {
+        "eyebrow_text": "@CHARACTER.HOME",
+        "heading": "Thousands have done projects with Character. You can be next.",
+        "subheading": "#madewithcharacter",
+        "bg_color": "#fafff5",
+        "text_color": "#004b1a",
+        "autoplay": true,
+        "autoplay_speed": 4,
+        "slides_per_view_desktop": 4,
+        "slides_per_view_mobile": 1
+      }
+    },
+    "section_bestsellers_3CNakw": {
+      "type": "section-bestsellers",
+      "name": "Best Sellers",
+      "settings": {
+        "heading": "Shop our best sellers",
+        "products_to_show": 12,
+        "image_ratio": "portrait",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none"
+      }
+    }
+  },
+  "order": [
+    "section_video_banner_GcD46R",
+    "featured_collection",
+    "collection_grid_G86ycq",
+    "velocity_marquee_rjjjhQ",
+    "hero_banner_e39Myb",
+    "hero_banner_Yz699K",
+    "hero_banner_jzpXyc",
+    "social_proof_carousel_PqYNTT",
+    "section_bestsellers_3CNakw"
+  ]
+}

@@ -1,0 +1,106 @@
+{{ 'collection-tabs.css' | asset_url | stylesheet_tag }}
+<script src="{{ 'collection-tabs.js' | asset_url }}" defer></script>
+
+<div class="collection-tabs-wrapper">
+  <div class="">
+    <div class="collection-tabs-container">
+      <button
+        class="tab-arrow tab-arrow-left"
+        aria-label="Scroll left"
+        data-direction="left">
+        <svg
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          fill="none">
+          <path
+            d="M15 18L9 12L15 6"
+            stroke="currentColor"
+            stroke-width="2.5"
+            stroke-linecap="round"
+            stroke-linejoin="round" />
+        </svg>
+      </button>
+
+      <div class="collection-tabs-scroll">
+        <div class="collection-tabs">
+          {% for block in section.blocks %}
+            {% if block.settings.collection != blank %}
+              {% assign is_active = false %}
+              {% if collection.handle == block.settings.collection.handle %}
+                {% assign is_active = true %}
+              {% endif %}
+
+              <a
+                href="{{ block.settings.collection.url }}"
+                class="collection-tab {% if is_active %}active{% endif %}"
+                data-collection="{{ block.settings.collection.handle }}">
+                {{ block.settings.collection.title }}
+              </a>
+            {% endif %}
+          {% endfor %}
+        </div>
+      </div>
+
+      <button
+        class="tab-arrow tab-arrow-right"
+        aria-label="Scroll right"
+        data-direction="right">
+        <svg
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          fill="none">
+          <path
+            d="M9 18L15 12L9 6"
+            stroke="currentColor"
+            stroke-width="2.5"
+            stroke-linecap="round"
+            stroke-linejoin="round" />
+        </svg>
+      </button>
+    </div>
+  </div>
+</div>
+
+{% schema %}
+  {
+    "name": "Collection Tabs",
+    "settings": [],
+    "blocks": [
+      {
+        "type": "tab",
+        "name": "Collection Tab",
+        "settings": [
+          {
+            "type": "collection",
+            "id": "collection",
+            "label": "Collection"
+          }
+        ]
+      }
+    ],
+    "presets": [
+      {
+        "name": "Collection Tabs",
+        "blocks": [
+          {
+            "type": "tab"
+          },
+          {
+            "type": "tab"
+          },
+          {
+            "type": "tab"
+          },
+          {
+            "type": "tab"
+          },
+          {
+            "type": "tab"
+          }
+        ]
+      }
+    ]
+  }
+{% endschema %}

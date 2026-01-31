@@ -1,0 +1,193 @@
+{{ 'social-proof-carousel.css' | asset_url | stylesheet_tag }}
+<script src="{{ 'social-proof-carousel.js' | asset_url }}" defer="defer"></script>
+
+<div
+  class="social-proof-carousel-wrapper"
+  data-autoplay="{{ section.settings.autoplay }}"
+  data-autoplay-speed="{{ section.settings.autoplay_speed }}">
+
+  <div class="social-proof-content">
+    {% if section.settings.eyebrow_text != blank %}
+      <p class="social-proof-eyebrow">{{ section.settings.eyebrow_text }}</p>
+    {% endif %}
+
+    {% if section.settings.heading != blank %}
+      <h2 class="social-proof-heading">{{ section.settings.heading }}</h2>
+    {% endif %}
+
+    {% if section.settings.subheading != blank %}
+      <p class="social-proof-subheading">{{ section.settings.subheading }}</p>
+    {% endif %}
+  </div>
+
+  <div
+    class="social-proof-carousel"
+    data-bg="{{ section.settings.bg_color }}"
+    data-color="{{ section.settings.text_color }}"
+    data-slides-desktop="{{ section.settings.slides_per_view_desktop }}"
+    data-slides-mobile="{{ section.settings.slides_per_view_mobile }}">
+    <div class="carousel-track">
+      {% for block in section.blocks %}
+        <div class="carousel-slide" {{ block.shopify_attributes }}>
+          {% if block.settings.image != blank %}
+            <div class="carousel-image">
+              {{ block.settings.image | image_url: width: 800 | image_tag: loading: 'lazy', alt: block.settings.image.alt | default: section.settings.heading
+              }}
+            </div>
+          {% else %}
+            <div class="carousel-image carousel-placeholder">
+              {{ 'product-1' | placeholder_svg_tag: 'placeholder-svg' }}
+            </div>
+          {% endif %}
+        </div>
+      {% endfor %}
+    </div>
+
+    {% if section.blocks.size > 1 %}
+      <div class="carousel-navigation">
+        <button
+          type="button"
+          class="carousel-btn carousel-prev"
+          aria-label="Previous slide">
+          <svg
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none">
+            <path
+              d="M15 18L9 12L15 6"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+        </button>
+        <button
+          type="button"
+          class="carousel-btn carousel-next"
+          aria-label="Next slide">
+          <svg
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none">
+            <path
+              d="M9 18L15 12L9 6"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="carousel-dots"></div>
+    {% endif %}
+  </div>
+</div>
+
+{% schema %}
+  {
+    "name": "Social Proof Carousel",
+    "tag": "section",
+    "class": "section-social-proof-carousel",
+    "settings": [
+      {
+        "type": "text",
+        "id": "eyebrow_text",
+        "label": "Eyebrow Text",
+        "default": "@CHARACTER.HOME"
+      },
+      {
+        "type": "textarea",
+        "id": "heading",
+        "label": "Heading",
+        "default": "Thousands have done projects with Character. You can be next."
+      },
+      {
+        "type": "text",
+        "id": "subheading",
+        "label": "Subheading",
+        "default": "#madewithcharacter"
+      },
+      {
+        "type": "color",
+        "id": "bg_color",
+        "label": "Background Color",
+        "default": "#FAFFF5"
+      },
+      {
+        "type": "color",
+        "id": "text_color",
+        "label": "Text Color",
+        "default": "#004B1A"
+      },
+      {
+        "type": "checkbox",
+        "id": "autoplay",
+        "label": "Auto-play Carousel",
+        "default": true
+      },
+      {
+        "type": "range",
+        "id": "autoplay_speed",
+        "label": "Auto-play Speed (seconds)",
+        "min": 2,
+        "max": 10,
+        "step": 1,
+        "default": 4,
+        "unit": "s"
+      },
+      {
+        "type": "range",
+        "id": "slides_per_view_desktop",
+        "label": "Slides Per View (Desktop)",
+        "min": 2,
+        "max": 6,
+        "step": 1,
+        "default": 4
+      },
+      {
+        "type": "range",
+        "id": "slides_per_view_mobile",
+        "label": "Slides Per View (Mobile)",
+        "min": 1,
+        "max": 3,
+        "step": 1,
+        "default": 1
+      }
+    ],
+    "blocks": [
+      {
+        "type": "image",
+        "name": "Carousel Image",
+        "settings": [
+          {
+            "type": "image_picker",
+            "id": "image",
+            "label": "Image"
+          }
+        ]
+      }
+    ],
+    "presets": [
+      {
+        "name": "Social Proof Carousel",
+        "blocks": [
+          {
+            "type": "image"
+          },
+          {
+            "type": "image"
+          },
+          {
+            "type": "image"
+          },
+          {
+            "type": "image"
+          }
+        ]
+      }
+    ]
+  }
+{% endschema %}

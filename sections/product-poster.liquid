@@ -1,0 +1,109 @@
+{% comment %}
+  Product hero banners/posters section
+  Shows 3 full-width image banners
+  Desktop: 1920x600px images
+  Mobile: 800x800px images
+{% endcomment %}
+{{ 'product-posters.css' | asset_url | stylesheet_tag }}
+<script src="{{ 'product-posters.js' | asset_url }}" defer="defer"></script>
+
+<div class="product-posters">
+  <div class="product-posters__container">
+    {%- for block in section.blocks -%}
+      {%- case block.type -%}
+        {%- when 'poster' -%}
+          <div class="product-poster" {{ block.shopify_attributes }}>
+            <picture>
+              {%- if block.settings.image_mobile != blank -%}
+                <source media="(max-width: 749px)" srcset="{{ block.settings.image_mobile | image_url: width: 800 }}">
+              {%- endif -%}
+
+              {%- if block.settings.image_desktop != blank -%}
+                <img
+                  src="{{ block.settings.image_desktop | image_url: width: 1920 }}"
+                  srcset="{{ block.settings.image_desktop | image_url: width: 1920 }} 1920w,
+                          {{ block.settings.image_desktop | image_url: width: 1440 }} 1440w,
+                          {{ block.settings.image_desktop | image_url: width: 1200 }} 1200w"
+                  sizes="100vw"
+                  alt="{{ block.settings.image_alt | escape }}"
+                  class="product-poster__image"
+                  loading="lazy"
+                  width="1920"
+                  height="600">
+              {%- else -%}
+                <div class="product-poster__placeholder">
+                  {{ 'lifestyle-1' | placeholder_svg_tag: 'placeholder-svg' }}
+                </div>
+              {%- endif -%}
+            </picture>
+          </div>
+      {%- endcase -%}
+    {%- endfor -%}
+  </div>
+</div>
+
+{% schema %}
+  {
+    "name": "Product Posters",
+    "tag": "section",
+    "class": "section-product-posters",
+    "settings": [
+      {
+        "type": "paragraph",
+        "content": "Add 3 full-width image banners. Desktop images should be 1920x600px, mobile images 800x800px."
+      }
+    ],
+    "blocks": [
+      {
+        "type": "poster",
+        "name": "Poster",
+        "limit": 3,
+        "settings": [
+          {
+            "type": "image_picker",
+            "id": "image_desktop",
+            "label": "Desktop Image",
+            "info": "Recommended: 1920x600px"
+          },
+          {
+            "type": "image_picker",
+            "id": "image_mobile",
+            "label": "Mobile Image",
+            "info": "Recommended: 800x800px"
+          },
+          {
+            "type": "text",
+            "id": "image_alt",
+            "label": "Image Alt Text",
+            "default": "Product feature image"
+          }
+        ]
+      }
+    ],
+    "presets": [
+      {
+        "name": "Product Posters",
+        "blocks": [
+          {
+            "type": "poster",
+            "settings": {
+              "image_alt": "Premium Craftsmanship"
+            }
+          },
+          {
+            "type": "poster",
+            "settings": {
+              "image_alt": "Scandinavian Lifestyle"
+            }
+          },
+          {
+            "type": "poster",
+            "settings": {
+              "image_alt": "Sustainability Promise"
+            }
+          }
+        ]
+      }
+    ]
+  }
+{% endschema %}

@@ -1,0 +1,251 @@
+.collection-grid-section {
+  padding: 4rem 0;
+    background-color: #fafff5;
+    border-top: 1px solid green;
+}
+
+.page-width {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.section-collection-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.section-collection-heading {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 3rem;
+  font-weight: 600;
+  color: #004B1A;
+  margin: 0 0 1rem;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+}
+
+.section-collection-subheading {
+  font-size: 1.125rem;
+  color: #6B7A6E;
+  margin: 0;
+  font-weight: 400;
+}
+
+.collection-grid-wrapper {
+  position: relative;
+  padding: 10px
+}
+
+.collection-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+}
+
+.collection-card {
+  position: relative;
+  background: #ffffff;
+  border: 1px solid #DDE6C8;
+  border-radius: 0;
+  overflow: hidden;
+  transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1), 
+              box-shadow 0.4s cubic-bezier(0.4, 0, 0.2, 1),
+              border-color 0.3s ease;
+}
+
+.collection-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 24px rgba(0, 75, 26, 0.08);
+  border-color: #004B1A;
+}
+
+.collection-card__link {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+}
+
+.collection-card__image-wrapper {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  background: #FBFBD3;
+}
+
+.collection-card__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.collection-card:hover .collection-card__image {
+  transform: scale(1.05);
+}
+
+.collection-card__overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(180deg, transparent 0%, rgba(0, 75, 26, 0.3) 100%);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.collection-card:hover .collection-card__overlay {
+  opacity: 1;
+}
+
+.collection-card__content {
+  padding: 1.5rem;
+  background: #ffffff;
+}
+
+.collection-card__title {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #004B1A;
+  margin: 0 0 0.5rem;
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+}
+
+.collection-card__description {
+  font-size: 0.9rem;
+  color: #6B7A6E;
+  margin: 0 0 1rem;
+  line-height: 1.6;
+}
+
+.collection-card__cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #004B1A;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  transition: color 0.3s ease, gap 0.3s ease;
+}
+
+.collection-card:hover .collection-card__cta {
+  color: #631B42;
+  gap: 0.75rem;
+}
+
+.collection-card__cta svg {
+  transition: transform 0.3s ease;
+}
+
+.collection-card:hover .collection-card__cta svg {
+  transform: translateX(4px);
+}
+
+.collection-grid__nav {
+  display: none;
+}
+
+.collection-nav__btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 48px;
+  height: 48px;
+  background: #004B1A;
+  border: 1px solid #004B1A;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  z-index: 10;
+  color: #ffffff;
+}
+
+.collection-nav__btn:hover {
+  background: #FBE8D3;
+  border-color: #631B42;
+  color: #631B42;
+}
+
+.collection-nav__btn--prev {
+  left: -24px;
+}
+
+.collection-nav__btn--next {
+  right: -24px;
+}
+
+.collection-nav__btn:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+@media screen and (max-width: 989px) {
+  .collection-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+  }
+
+  .section-collection-heading {
+    font-size: 2.5rem;
+  }
+}
+
+@media screen and (max-width: 749px) {
+  .collection-grid-section {
+    padding: 3rem 0;
+    }
+
+  .page-width {
+    padding: 0 1rem;
+  }
+
+  .section-collection-header {
+    margin-bottom: 2rem;
+  }
+
+  .section-collection-heading {
+    font-size: 2rem;
+  }
+
+  .section-subheading {
+    font-size: 1rem;
+  }
+
+  .collection-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+  }
+
+  .collection-grid__nav {
+    display: none;
+  }
+
+  .collection-card__title {
+    font-size: 1.25rem;
+  }
+
+  .collection-card__description {
+    font-size: 0.85rem;
+  }
+
+  .collection-card__content {
+    padding: 1.25rem;
+  }
+}
+
+.placeholder-svg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  background: #FBFBD3;
+}

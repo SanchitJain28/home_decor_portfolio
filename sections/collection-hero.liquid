@@ -1,0 +1,149 @@
+{{ 'collection-hero.css' | asset_url | stylesheet_tag }}
+
+{% assign collection_handle = collection.handle %}
+{% assign hero_image_desktop = nil %}
+{% assign hero_image_mobile = nil %}
+{% assign hero_url = nil %}
+
+{% for block in section.blocks %}
+  {% if block.settings.collection_handle == collection_handle %}
+    {% if block.settings.hero_image_desktop %}
+      {% assign hero_image_desktop = block.settings.hero_image_desktop %}
+    {% endif %}
+    {% if block.settings.hero_image_mobile %}
+      {% assign hero_image_mobile = block.settings.hero_image_mobile %}
+    {% endif %}
+    {% if block.settings.hero_url %}
+      {% assign hero_url = block.settings.hero_url %}
+    {% endif %}
+  {% endif %}
+{% endfor %}
+
+<div class="collection-product-hero" data-collection-product-hero>
+  {% if hero_image_desktop or hero_image_mobile %}
+    {% if hero_url != blank %}
+      <a href="{{ hero_url }}" class="collection-product-hero__link">
+    {% endif %}
+
+    {% if hero_image_desktop %}
+      <div class="collection-product-hero__image-wrapper collection-product-hero__image-wrapper--desktop">
+        <img
+          src="{{ hero_image_desktop | image_url: width: 1920 }}"
+          srcset="{{ hero_image_desktop | image_url: width: 1920 }} 1920w,
+                  {{ hero_image_desktop | image_url: width: 1440 }} 1440w,
+                  {{ hero_image_desktop | image_url: width: 1200 }} 1200w"
+          sizes="100vw"
+          alt="{{ collection.title | escape }}"
+          loading="eager"
+          width="1920"
+          height="600"
+          class="collection-product-hero__image">
+      </div>
+    {% endif %}
+
+    {% if hero_image_mobile %}
+      <div class="collection-product-hero__image-wrapper collection-product-hero__image-wrapper--mobile">
+        <img
+          src="{{ hero_image_mobile | image_url: width: 800 }}"
+          srcset="{{ hero_image_mobile | image_url: width: 800 }} 800w,
+                  {{ hero_image_mobile | image_url: width: 600 }} 600w,
+                  {{ hero_image_mobile | image_url: width: 400 }} 400w"
+          sizes="100vw"
+          alt="{{ collection.title | escape }}"
+          loading="eager"
+          width="800"
+          height="800"
+          class="collection-product-hero__image">
+      </div>
+    {% endif %}
+
+    {% if hero_url != blank %}
+      </a>
+    {% endif %}
+  {% else %}
+    <div class="collection-product-hero__image-wrapper">
+      <div class="collection-product-hero__placeholder">
+        {{ 'collection-1' | placeholder_svg_tag: 'placeholder-svg' }}
+      </div>
+    </div>
+  {% endif %}
+</div>
+
+<script src="{{ 'collection-hero.js' | asset_url }}" defer></script>
+
+{% schema %}
+  {
+    "name": "Collection Hero Image",
+    "tag": "section",
+    "class": "section",
+    "blocks": [
+      {
+        "type": "collection",
+        "name": "Collection Image",
+        "settings": [
+          {
+            "type": "text",
+            "id": "collection_handle",
+            "label": "Collection Handle",
+            "info": "Enter exact collection handle (e.g., 'kitchen-dining')"
+          },
+          {
+            "type": "image_picker",
+            "id": "hero_image_desktop",
+            "label": "Desktop Hero Image",
+            "info": "Upload at 1920x600px (3.2:1 ratio)"
+          },
+          {
+            "type": "image_picker",
+            "id": "hero_image_mobile",
+            "label": "Mobile Hero Image",
+            "info": "Upload at 800x800px (1:1 ratio)"
+          },
+          {
+            "type": "url",
+            "id": "hero_url",
+            "label": "Hero Image URL",
+            "info": "Optional: Link destination when hero is clicked"
+          }
+        ]
+      }
+    ],
+    "presets": [
+      {
+        "name": "Collection Hero Image",
+        "blocks": [
+          {
+            "type": "collection",
+            "settings": {
+              "collection_handle": "kitchen-dining"
+            }
+          },
+          {
+            "type": "collection",
+            "settings": {
+              "collection_handle": "living-essentials"
+            }
+          },
+          {
+            "type": "collection",
+            "settings": {
+              "collection_handle": "bedroom-retreat"
+            }
+          },
+          {
+            "type": "collection",
+            "settings": {
+              "collection_handle": "home-office"
+            }
+          },
+          {
+            "type": "collection",
+            "settings": {
+              "collection_handle": "seasonal-edit"
+            }
+          }
+        ]
+      }
+    ]
+  }
+{% endschema %}

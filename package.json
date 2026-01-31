@@ -1,0 +1,15 @@
+{
+  "name": "home_decor_portfolio",
+  "version": "1.0.0",
+  "description": "this is a website for home_decor_protfolio",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "shopify theme dev --store=maison-luxe-23.myshopify.com",
+    "push": "shopify theme push",
+    "pull": "shopify theme pull --theme 146420793479"
+  }
+}

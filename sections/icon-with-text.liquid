@@ -1,0 +1,312 @@
+{% comment %}
+  Icon With Text Carousel - Maison Luxe
+  Displays icons with text in a GSAP-powered carousel
+{% endcomment %}
+<script src="{{ 'icon-with-text.js' | asset_url }}" defer></script>
+{{ 'icon-with-text.css' | asset_url | stylesheet_tag }}
+
+<section class="icon-with-text " style="background-color: {{ section.settings.background_color }};">
+
+  <div class="page-width">
+    {%- if section.settings.heading != blank -%}
+      <div class="icon-with-text__header">
+        <h2 class="icon-with-text__heading">{{ section.settings.heading }}</h2>
+        {%- if section.settings.subheading != blank -%}
+          <p class="icon-with-text__subheading">{{ section.settings.subheading }}</p>
+        {%- endif -%}
+      </div>
+    {%- endif -%}
+
+    <div class="icon-with-text__carousel" data-carousel>
+      <div class="icon-with-text__carousel-wrapper">
+        <div class="icon-with-text__track" data-track>
+          {%- for block in section.blocks -%}
+            {%- case block.type -%}
+              {%- when 'icon_block' -%}
+                <div
+                  class="icon-with-text__item"
+                  {{ block.shopify_attributes }}
+                  data-item>
+                  {%- if block.settings.enable_link -%}
+                    <a href="{{ block.settings.link }}" class="icon-with-text__link">
+                  {%- endif -%}
+
+                  <div class="icon-with-text__icon-wrapper" style="background-color: {{ block.settings.icon_background }};">
+                    {%- if block.settings.custom_svg != blank -%}
+                      <div class="icon-with-text__icon">
+                        {{ block.settings.custom_svg }}
+                      </div>
+                    {%- elsif block.settings.icon_name != blank -%}
+                      <div class="icon-with-text__icon">
+                        {% render 'icon-library'
+                          , icon: block.settings.icon_name %}
+                      </div>
+                    {%- endif -%}
+                  </div>
+
+                  <div class="icon-with-text__content">
+                    {%- if block.settings.title != blank -%}
+                      <h3 class="icon-with-text__title" style="color: {{ block.settings.title_color }};">
+                        {{ block.settings.title }}
+                      </h3>
+                    {%- endif -%}
+
+                    {%- if block.settings.text != blank -%}
+                      <div class="icon-with-text__text" style="color: {{ block.settings.text_color }};">
+                        {{ block.settings.text }}
+                      </div>
+                    {%- endif -%}
+                  </div>
+
+                  {%- if block.settings.enable_link -%}
+                    </a>
+                  {%- endif -%}
+                </div>
+            {%- endcase -%}
+          {%- endfor -%}
+        </div>
+      </div>
+
+      <div class="icon-with-text__nav">
+        <div class="icon-with-text__progress-wrapper" data-progress-wrapper>
+          <div class="icon-with-text__progress-bar" data-progress-bar>
+            <div class="icon-with-text__progress-handle"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+{%- style -%}
+  .section-{{ section.id }}-padding {
+    padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+    padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+  }
+
+  @media screen and (min-width: 750px) {
+    .section-{{ section.id }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+{%- endstyle -%}
+
+{% schema %}
+  {
+    "name": "Icon With Text Carousel",
+    "tag": "section",
+    "class": "section-icon-with-text",
+    "settings": [
+      {
+        "type": "header",
+        "content": "Section Settings"
+      },
+      {
+        "type": "text",
+        "id": "heading",
+        "label": "Heading",
+        "default": "Why Choose Us"
+      },
+      {
+        "type": "textarea",
+        "id": "subheading",
+        "label": "Subheading",
+        "default": "Discover what makes our products special"
+      },
+      {
+        "type": "color",
+        "id": "background_color",
+        "label": "Background Color",
+        "default": "#FAFFF5"
+      },
+      {
+        "type": "header",
+        "content": "Spacing"
+      },
+      {
+        "type": "range",
+        "id": "padding_top",
+        "min": 0,
+        "max": 120,
+        "step": 4,
+        "unit": "px",
+        "label": "Top padding",
+        "default": 80
+      },
+      {
+        "type": "range",
+        "id": "padding_bottom",
+        "min": 0,
+        "max": 120,
+        "step": 4,
+        "unit": "px",
+        "label": "Bottom padding",
+        "default": 80
+      }
+    ],
+    "blocks": [
+      {
+        "type": "icon_block",
+        "name": "Icon Block",
+        "settings": [
+          {
+            "type": "header",
+            "content": "Icon"
+          },
+          {
+            "type": "select",
+            "id": "icon_name",
+            "label": "Select Icon",
+            "options": [
+              {
+                "value": "truck",
+                "label": "Truck / Delivery"
+              },
+              {
+                "value": "shield",
+                "label": "Shield / Security"
+              },
+              {
+                "value": "leaf",
+                "label": "Leaf / Eco"
+              },
+              {
+                "value": "star",
+                "label": "Star / Quality"
+              },
+              {
+                "value": "heart",
+                "label": "Heart / Love"
+              },
+              {
+                "value": "box",
+                "label": "Box / Package"
+              },
+              {
+                "value": "clock",
+                "label": "Clock / Time"
+              },
+              {
+                "value": "checkmark",
+                "label": "Checkmark / Success"
+              }
+            ],
+            "default": "truck"
+          },
+          {
+            "type": "html",
+            "id": "custom_svg",
+            "label": "Custom SVG (Optional)",
+            "info": "Paste custom SVG code. Overrides icon selection."
+          },
+          {
+            "type": "color",
+            "id": "icon_background",
+            "label": "Icon Background Color",
+            "default": "#FBFBD3"
+          },
+          {
+            "type": "header",
+            "content": "Content"
+          },
+          {
+            "type": "text",
+            "id": "title",
+            "label": "Title",
+            "default": "Free Shipping"
+          },
+          {
+            "type": "color",
+            "id": "title_color",
+            "label": "Title Color",
+            "default": "#004B1A"
+          },
+          {
+            "type": "textarea",
+            "id": "text",
+            "label": "Description",
+            "default": "On orders over $100"
+          },
+          {
+            "type": "color",
+            "id": "text_color",
+            "label": "Text Color",
+            "default": "#004B1A"
+          },
+          {
+            "type": "header",
+            "content": "Link (Optional)"
+          },
+          {
+            "type": "checkbox",
+            "id": "enable_link",
+            "label": "Enable link",
+            "default": false
+          },
+          {
+            "type": "url",
+            "id": "link",
+            "label": "Link URL"
+          }
+        ]
+      }
+    ],
+    "presets": [
+      {
+        "name": "Icon With Text Carousel",
+        "blocks": [
+          {
+            "type": "icon_block",
+            "settings": {
+              "icon_name": "truck",
+              "title": "Free Shipping",
+              "text": "On orders over $100"
+            }
+          },
+          {
+            "type": "icon_block",
+            "settings": {
+              "icon_name": "shield",
+              "title": "Secure Payment",
+              "text": "100% protected checkout"
+            }
+          },
+          {
+            "type": "icon_block",
+            "settings": {
+              "icon_name": "leaf",
+              "title": "Eco Friendly",
+              "text": "Sustainable materials"
+            }
+          },
+          {
+            "type": "icon_block",
+            "settings": {
+              "icon_name": "star",
+              "title": "Premium Quality",
+              "text": "Handcrafted excellence"
+            }
+          },
+          {
+            "type": "icon_block",
+            "settings": {
+              "icon_name": "heart",
+              "title": "Made with Love",
+              "text": "Crafted with care"
+            }
+          },
+          {
+            "type": "icon_block",
+            "settings": {
+              "icon_name": "clock",
+              "title": "Fast Delivery",
+              "text": "2-5 business days"
+            }
+          }
+        ]
+      }
+    ]
+  }
+{% endschema %}

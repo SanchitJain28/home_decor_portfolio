@@ -1,0 +1,180 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "banner": {
+      "type": "main-collection-banner",
+      "settings": {
+        "show_collection_description": true,
+        "show_collection_image": true
+      }
+    },
+    "collection_tabs_XgGRYr": {
+      "type": "collection-tabs",
+      "blocks": {
+        "tab_q6ipDt": {
+          "type": "tab",
+          "settings": {
+            "collection": "bedroom-retreat"
+          }
+        },
+        "tab_ajx98U": {
+          "type": "tab",
+          "settings": {
+            "collection": "home-office"
+          }
+        },
+        "tab_gzk88T": {
+          "type": "tab",
+          "settings": {
+            "collection": "frontpage"
+          }
+        },
+        "tab_EbELYK": {
+          "type": "tab",
+          "settings": {
+            "collection": "kitchen-dining"
+          }
+        },
+        "tab_DLn8AM": {
+          "type": "tab",
+          "settings": {
+            "collection": "living-essentials"
+          }
+        },
+        "tab_rz97Bm": {
+          "type": "tab",
+          "settings": {
+            "collection": "seasonal-edit"
+          }
+        }
+      },
+      "block_order": [
+        "tab_q6ipDt",
+        "tab_ajx98U",
+        "tab_gzk88T",
+        "tab_EbELYK",
+        "tab_DLn8AM",
+        "tab_rz97Bm"
+      ],
+      "name": "Collection Tabs",
+      "settings": {}
+    },
+    "product-grid": {
+      "type": "main-collection-product-grid",
+      "settings": {
+        "products_per_page": 16,
+        "columns_desktop": 4,
+        "columns_mobile": "2",
+        "color_scheme": "scheme-1",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "enable_filtering": true,
+        "filter_type": "horizontal",
+        "enable_sorting": true,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "velocity_marquee_ecUGtm": {
+      "type": "velocity-marquee",
+      "name": "Velocity Marquee",
+      "settings": {
+        "marquee_text": "Scandinavian Luxury • Timeless Design • Curated Living •",
+        "section_height": 40,
+        "bg_color": "#004b1a",
+        "text_color": "#c3ff87",
+        "font_size_desktop": 100,
+        "font_size_mobile": 48,
+        "base_speed": 1
+      }
+    },
+    "collection_hero_rikccw": {
+      "type": "collection-hero",
+      "blocks": {
+        "collection_xMi8Dg": {
+          "type": "collection",
+          "settings": {
+            "collection_handle": "kitchen-dining",
+            "hero_image_desktop": "shopify://shop_images/8.png",
+            "hero_image_mobile": "shopify://shop_images/5.png",
+            "hero_url": "shopify://products/tidal-stoneware-pasta-bowl"
+          }
+        },
+        "collection_cbH6K6": {
+          "type": "collection",
+          "settings": {
+            "collection_handle": "frontpage",
+            "hero_image_desktop": "shopify://shop_images/11.png",
+            "hero_image_mobile": "shopify://shop_images/7_3cd34209-5499-469e-8c5f-8419fed7c4b5.png",
+            "hero_url": "shopify://products/kjell-solid-oak-writing-desk"
+          }
+        },
+        "collection_j78JUa": {
+          "type": "collection",
+          "settings": {
+            "collection_handle": "living-essentials",
+            "hero_image_desktop": "shopify://shop_images/7.png",
+            "hero_image_mobile": "shopify://shop_images/3.png",
+            "hero_url": "shopify://products/halo-round-floating-mirror"
+          }
+        },
+        "collection_tqjAQc": {
+          "type": "collection",
+          "settings": {
+            "collection_handle": "bedroom-retreat",
+            "hero_image_desktop": "shopify://shop_images/9.png",
+            "hero_image_mobile": "shopify://shop_images/4.png",
+            "hero_url": "shopify://products/organic-cotton-sateen-flat-sheet"
+          }
+        },
+        "collection_A7PJdK": {
+          "type": "collection",
+          "settings": {
+            "collection_handle": "home-office",
+            "hero_image_desktop": "shopify://shop_images/6.png",
+            "hero_image_mobile": "shopify://shop_images/Shop_Home_Office.png",
+            "hero_url": "shopify://products/linen-bound-project-planner"
+          }
+        },
+        "collection_HQ3Rxd": {
+          "type": "collection",
+          "settings": {
+            "collection_handle": "seasonal-edit",
+            "hero_image_desktop": "shopify://shop_images/10.png",
+            "hero_image_mobile": "shopify://shop_images/6_47fbd901-e68e-4a72-886f-0f52adb64435.png",
+            "hero_url": "shopify://products/frosted-glass-ambient-lamp"
+          }
+        }
+      },
+      "block_order": [
+        "collection_xMi8Dg",
+        "collection_cbH6K6",
+        "collection_j78JUa",
+        "collection_tqjAQc",
+        "collection_A7PJdK",
+        "collection_HQ3Rxd"
+      ],
+      "name": "Collection Hero",
+      "settings": {}
+    }
+  },
+  "order": [
+    "banner",
+    "collection_tabs_XgGRYr",
+    "product-grid",
+    "velocity_marquee_ecUGtm",
+    "collection_hero_rikccw"
+  ]
+}

@@ -1,0 +1,198 @@
+.collection-tabs-wrapper {
+  padding: 1rem 0;
+  position: sticky;
+  top: 65px;
+  z-index: 90;
+  border-bottom: 1px solid #dde6c8;
+  box-shadow: 0 2px 12px #004b1a0f;
+  background-color: #004b1a;
+}
+
+.collection-tabs-container {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.tab-arrow {
+  flex-shrink: 0;
+  width: 4rem;
+  height: 4rem;
+  background: #004b1a;
+  border: 1.5px solid #004b1a;
+  border-radius: 50%;
+  color: #c3ff87;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+.tab-arrow.active {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.tab-arrow:hover {
+  background: #004b1a;
+  border-color: #C3FF87;
+  transform: scale(1.05);
+}
+
+.tab-arrow:active {
+  transform: scale(0.95);
+}
+
+.tab-arrow svg {
+  width: 2rem;
+  height: 2rem;
+}
+
+.collection-tabs-scroll {
+  flex: 1;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+}
+
+.collection-tabs-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.collection-tabs {
+  display: flex;
+  gap: 1.2rem;
+  width: max-content;
+  padding: 0.4rem 0;
+}
+
+.collection-tab {
+  padding: 0.9rem 2.4rem;
+  color: #c3ff87;
+  font-size: 1.4rem;
+  font-weight: 500;
+  text-decoration: none;
+  border-radius: 0.5rem;
+  border: 1.5px solid #c3ff87;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  white-space: nowrap;
+  cursor: pointer;
+  flex-shrink: 0;
+  letter-spacing: 0.02em;
+  position: relative;
+  overflow: hidden;
+}
+
+.collection-tab::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-radius: 50%;
+  background: rgba(195, 255, 135, 0.3);
+  transform: translate(-50%, -50%);
+  transition:
+    width 0.5s ease,
+    height 0.5s ease;
+  z-index: 0;
+}
+
+.collection-tab:hover::before {
+  width: 300%;
+  height: 300%;
+}
+
+.collection-tab:hover {
+  background: #fbe8d3;
+  border-color: #631b42;
+  color: #631b42;
+  transform: translateY(-2px);
+}
+
+.collection-tab span {
+  position: relative;
+  z-index: 1;
+}
+
+.collection-tab.active {
+  background: linear-gradient(135deg, #c3ff87 0%, #a8e86d 100%);
+  color: #004b1a;
+  border-color: #004b1a;
+  font-weight: 600;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 75, 26, 0.15);
+}
+
+.collection-tab.active::after {
+  content: "";
+  position: absolute;
+  bottom: -1rem;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0.6rem;
+  height: 0.6rem;
+  background: #004b1a;
+  border-radius: 50%;
+}
+
+@media screen and (min-width: 750px) {
+  .collection-tabs-wrapper {
+    padding: 1.2rem 0;
+  }
+
+  .tab-arrow {
+    width: 4.4rem;
+    height: 4.4rem;
+  }
+
+  .tab-arrow svg {
+    width: 2.2rem;
+    height: 2.2rem;
+  }
+
+  .collection-tabs {
+    gap: 1.6rem;
+  }
+
+  .collection-tab {
+    padding: 1.4rem 3.2rem;
+    font-size: 1.5rem;
+  }
+}
+
+@media screen and (min-width: 990px) {
+
+
+  .tab-arrow {
+    width: 4.8rem;
+    height: 4.8rem;
+  }
+
+  .tab-arrow svg {
+    width: 2.4rem;
+    height: 2.4rem;
+  }
+
+  .collection-tabs {
+    gap: 2rem;
+  }
+
+  .collection-tab {
+    padding: 1.6rem 4rem;
+    font-size: 1.6rem;
+  }
+}
+
+@media screen and (min-width: 1400px) {
+  .collection-tabs {
+    gap: 2.4rem;
+  }
+}

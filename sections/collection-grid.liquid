@@ -1,0 +1,189 @@
+{{ 'collection-grid.css' | asset_url | stylesheet_tag }}
+<script src="{{ 'collection-grid.js' | asset_url }}" defer></script>
+
+<div class="collection-grid-section" data-section-id="{{ section.id }}">
+  <div class="">
+    {% if section.settings.heading != blank %}
+      <div class="section-collection-header">
+        <h2 class="section-collection-heading">{{ section.settings.heading }}</h2>
+        {% if section.settings.subheading != blank %}
+          <p class="section-collection-subheading">{{ section.settings.subheading }}</p>
+        {% endif %}
+      </div>
+    {% endif %}
+
+    <div class="collection-grid-wrapper">
+      <div class="collection-grid" data-collections-grid>
+        {% for block in section.blocks %}
+          {% assign collection = collections[block.settings.collection] %}
+          <div class="collection-card" data-collection-card>
+            <a href="{{ collection.url }}" class="collection-card__link">
+              <div class="collection-card__image-wrapper">
+                {% if block.settings.custom_image %}
+                  <img
+                    src="{{ block.settings.custom_image | image_url: width: 600 }}"
+                    srcset="{{ block.settings.custom_image | image_url: width: 600 }} 600w,
+                            {{ block.settings.custom_image | image_url: width: 400 }} 400w"
+                    sizes="(min-width: 990px) 25vw, (min-width: 750px) 50vw, 100vw"
+                    alt="{{ collection.title | escape }}"
+                    loading="lazy"
+                    width="600"
+                    height="750"
+                    class="collection-card__image">
+                {% elsif collection.image %}
+                  <img
+                    src="{{ collection.image | image_url: width: 600 }}"
+                    srcset="{{ collection.image | image_url: width: 600 }} 600w,
+                            {{ collection.image | image_url: width: 400 }} 400w"
+                    sizes="(min-width: 990px) 25vw, (min-width: 750px) 50vw, 100vw"
+                    alt="{{ collection.title | escape }}"
+                    loading="lazy"
+                    width="600"
+                    height="750"
+                    class="collection-card__image">
+                {% else %}
+                  {{ 'collection-1' | placeholder_svg_tag: 'placeholder-svg' }}
+                {% endif %}
+                <div class="collection-card__overlay"></div>
+              </div>
+
+              <div class="collection-card__content">
+                <h3 class="collection-card__title">{{ collection.title }}</h3>
+                {% if block.settings.description != blank %}
+                  <p class="collection-card__description">{{ block.settings.description }}</p>
+                {% endif %}
+                <span class="collection-card__cta">
+                  {{ block.settings.button_label | default: 'Shop Now' }}
+                  <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 16 16"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M1 8H15M15 8L8 1M15 8L8 15"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round" />
+                  </svg>
+                </span>
+              </div>
+            </a>
+          </div>
+        {% endfor %}
+      </div>
+
+      <div class="collection-grid__nav">
+        <button
+          class="collection-nav__btn collection-nav__btn--prev"
+          data-nav-prev
+          aria-label="Previous">
+          <svg
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M15 18L9 12L15 6"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+        </button>
+        <button
+          class="collection-nav__btn collection-nav__btn--next"
+          data-nav-next
+          aria-label="Next">
+          <svg
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M9 18L15 12L9 6"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+{% schema %}
+  {
+    "name": "Collection Grid",
+    "tag": "section",
+    "class": "section",
+    "settings": [
+      {
+        "type": "text",
+        "id": "heading",
+        "label": "Heading",
+        "default": "Shop by Collection"
+      },
+      {
+        "type": "text",
+        "id": "subheading",
+        "label": "Subheading",
+        "default": "Curated collections for every space"
+      }
+    ],
+    "blocks": [
+      {
+        "type": "collection",
+        "name": "Collection",
+        "settings": [
+          {
+            "type": "collection",
+            "id": "collection",
+            "label": "Collection"
+          },
+          {
+            "type": "image_picker",
+            "id": "custom_image",
+            "label": "Custom Image",
+            "info": "Overrides collection's default image. Recommended: 600x750px (4:5 ratio)"
+          },
+          {
+            "type": "text",
+            "id": "description",
+            "label": "Description"
+          },
+          {
+            "type": "text",
+            "id": "button_label",
+            "label": "Button Label",
+            "default": "Shop Now"
+          }
+        ]
+      }
+    ],
+    "presets": [
+      {
+        "name": "Collection Grid",
+        "blocks": [
+          {
+            "type": "collection"
+          },
+          {
+            "type": "collection"
+          },
+          {
+            "type": "collection"
+          },
+          {
+            "type": "collection"
+          }
+        ]
+      }
+    ]
+  }
+{% endschema %}

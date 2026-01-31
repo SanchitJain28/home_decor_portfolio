@@ -1,0 +1,2061 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "vendor": {
+          "type": "text",
+          "settings": {
+            "text": "{{ product.vendor }}",
+            "text_style": "uppercase"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "circle"
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": true
+          }
+        },
+        "description": {
+          "type": "description",
+          "settings": {}
+        },
+        "ai_crosssell_upsell_related_related_products_product_TH3RCy": {
+          "type": "shopify://apps/ai-crosssell-upsell-related/blocks/related-products-product/0199dd7b-72e5-751a-a2e8-334b87d734af",
+          "settings": {
+            "margin_top": 0,
+            "margin_bottom": 0,
+            "primary_color": "#004b1a",
+            "heading_color": "#004b1a",
+            "text_color": "#004b1a",
+            "variant_text_color": "#004b1a",
+            "variant_background_color": "#fafff5",
+            "variant_border_color": "#fbfbd3",
+            "card_background": "#fafff5",
+            "card_border_color": "#004b1a",
+            "price_color": "#004b1a",
+            "button_background_color": "#004b1a",
+            "button_text_color": "#fbfbd3",
+            "text_align": "center",
+            "heading_size": 24,
+            "card_spacing": 20,
+            "card_min_width": 200,
+            "card_fixed_width_desktop": 220,
+            "card_border_radius": 0,
+            "image_height": 180,
+            "image_aspect_ratio": "1:1",
+            "image_fit": "contain"
+          }
+        }
+      },
+      "block_order": [
+        "vendor",
+        "title",
+        "price",
+        "variant_picker",
+        "quantity_selector",
+        "buy_buttons",
+        "description",
+        "ai_crosssell_upsell_related_related_products_product_TH3RCy"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "color_scheme": "scheme-1",
+        "media_size": "large",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "gallery_layout": "stacked",
+        "mobile_thumbnails": "hide",
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "hide_variants": true,
+        "enable_video_looping": false,
+        "padding_top": 36,
+        "padding_bottom": 12
+      }
+    },
+    "velocity_marquee_pUAdiq": {
+      "type": "velocity-marquee",
+      "name": "Velocity Marquee",
+      "settings": {
+        "marquee_text": "Scandinavian Luxury • Timeless Design • Curated Living •",
+        "section_height": 40,
+        "bg_color": "#004b1a",
+        "text_color": "#fafff5",
+        "font_size_desktop": 100,
+        "font_size_mobile": 48,
+        "base_speed": 1
+      }
+    },
+    "icon_with_text_WMhttC": {
+      "type": "icon-with-text",
+      "blocks": {
+        "icon_block_CDDVqp": {
+          "type": "icon_block",
+          "settings": {
+            "icon_name": "star",
+            "custom_svg": "",
+            "icon_background": "#fbfbd3",
+            "title": "Best Quality",
+            "title_color": "#004b1a",
+            "text": "Get the best quality products",
+            "text_color": "#6b7a6e",
+            "enable_link": false,
+            "link": ""
+          }
+        },
+        "icon_block_pW7WzC": {
+          "type": "icon_block",
+          "settings": {
+            "icon_name": "truck",
+            "custom_svg": "",
+            "icon_background": "#fbfbd3",
+            "title": "Free Shipping",
+            "title_color": "#004b1a",
+            "text": "On orders over $100",
+            "text_color": "#6b7a6e",
+            "enable_link": false,
+            "link": ""
+          }
+        },
+        "icon_block_GYGCik": {
+          "type": "icon_block",
+          "settings": {
+            "icon_name": "clock",
+            "custom_svg": "",
+            "icon_background": "#fbfbd3",
+            "title": "Fast delivery",
+            "title_color": "#004b1a",
+            "text": "get delivered in 1 to 2 days",
+            "text_color": "#004b1a",
+            "enable_link": false,
+            "link": ""
+          }
+        },
+        "icon_block_WJV87A": {
+          "type": "icon_block",
+          "settings": {
+            "icon_name": "shield",
+            "custom_svg": "",
+            "icon_background": "#fbfbd3",
+            "title": "Secure Payment",
+            "title_color": "#004b1a",
+            "text": "100% protected checkout",
+            "text_color": "#6b7a6e",
+            "enable_link": false,
+            "link": ""
+          }
+        },
+        "icon_block_NgiFbf": {
+          "type": "icon_block",
+          "settings": {
+            "icon_name": "leaf",
+            "custom_svg": "",
+            "icon_background": "#fbfbd3",
+            "title": "Eco Friendly",
+            "title_color": "#004b1a",
+            "text": "Sustainable materials",
+            "text_color": "#6b7a6e",
+            "enable_link": false,
+            "link": ""
+          }
+        },
+        "icon_block_gEQNzg": {
+          "type": "icon_block",
+          "settings": {
+            "icon_name": "heart",
+            "custom_svg": "",
+            "icon_background": "#fbfbd3",
+            "title": "Made with love",
+            "title_color": "#004b1a",
+            "text": "product created with love",
+            "text_color": "#004b1a",
+            "enable_link": false,
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "icon_block_CDDVqp",
+        "icon_block_pW7WzC",
+        "icon_block_GYGCik",
+        "icon_block_WJV87A",
+        "icon_block_NgiFbf",
+        "icon_block_gEQNzg"
+      ],
+      "name": "Icon With Text",
+      "settings": {
+        "heading": "Why Choose Us",
+        "subheading": "Discover what makes our products special",
+        "background_color": "#fafff5",
+        "padding_top": 80,
+        "padding_bottom": 80
+      }
+    },
+    "product_poster_mxMyD3": {
+      "type": "product-poster",
+      "blocks": {
+        "poster_MDk7kC": {
+          "type": "poster",
+          "settings": {
+            "image_desktop": "shopify://shop_images/12_04937f87-bfa6-404a-8fa0-624500c80d18.png",
+            "image_mobile": "shopify://shop_images/Shop_Home_Office_2.png",
+            "image_alt": "Sustainability Promise"
+          }
+        }
+      },
+      "block_order": [
+        "poster_MDk7kC"
+      ],
+      "name": "Product Posters",
+      "settings": {}
+    },
+    "product_poster_jebiEm": {
+      "type": "product-poster",
+      "blocks": {
+        "poster_Adxztb": {
+          "type": "poster",
+          "settings": {
+            "image_desktop": "shopify://shop_images/13_fca54e4f-6225-4d94-92a4-19ef63bfd38e.png",
+            "image_mobile": "shopify://shop_images/Shop_Home_Office_4.png",
+            "image_alt": "Sustainability Promise"
+          }
+        }
+      },
+      "block_order": [
+        "poster_Adxztb"
+      ],
+      "name": "Product Posters",
+      "settings": {}
+    },
+    "product_poster_CXGpne": {
+      "type": "product-poster",
+      "blocks": {
+        "poster_T7pdyC": {
+          "type": "poster",
+          "settings": {
+            "image_desktop": "shopify://shop_images/collection_phots_10.png",
+            "image_mobile": "shopify://shop_images/Shop_Home_Office_6.png",
+            "image_alt": "Sustainability Promise"
+          }
+        }
+      },
+      "block_order": [
+        "poster_T7pdyC"
+      ],
+      "name": "Product Posters",
+      "settings": {}
+    },
+    "related-products": {
+      "type": "related-products",
+      "settings": {
+        "heading": "You may also like",
+        "heading_size": "h2",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "columns_mobile": "2",
+        "color_scheme": "scheme-1",
+        "image_ratio": "square",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "padding_top": 36,
+        "padding_bottom": 28
+      }
+    },
+    "product_reviews_4gxfAt": {
+      "type": "product-reviews",
+      "blocks": {
+        "review_kbnJJQ": {
+          "type": "review",
+          "settings": {
+            "author_name": "Søren Lundqvist",
+            "verified_buyer": true,
+            "review_date": "2 days ago",
+            "rating": 5,
+            "review_title": "Tactile Perfection",
+            "review_text": "The weight of the stone in the Kitchen & Dining collection is significant. It feels like an heirloom piece rather than a disposable accessory. Truly captures the Scandi essence.",
+            "product_variant": "Kitchen & Dining - Stone",
+            "show_helpful": true,
+            "helpful_yes": 14,
+            "helpful_no": 0
+          }
+        },
+        "review_BrWrN3": {
+          "type": "review",
+          "settings": {
+            "author_name": "Elina Berg",
+            "verified_buyer": true,
+            "review_date": "5 days ago",
+            "rating": 5,
+            "review_title": "Quiet Luxury",
+            "review_text": "I purchased the Wool throw from the Bedroom Retreat. The weave is tight and the color (Dove Grey) is exactly as pictured. It adds a layer of calm to my morning routine.",
+            "product_variant": "Bedroom Retreat - Wool",
+            "show_helpful": true,
+            "helpful_yes": 22,
+            "helpful_no": 1
+          }
+        },
+        "review_a3EC9M": {
+          "type": "review",
+          "settings": {
+            "author_name": "Lukas Nielsen",
+            "verified_buyer": true,
+            "review_date": "1 week ago",
+            "rating": 4,
+            "review_title": "Beautiful, but substantial",
+            "review_text": "The Walnut desk organizer is stunning. My only note is that it is larger than I anticipated—make sure to measure your desk space. The finish is buttery smooth.",
+            "product_variant": "Home Office - Walnut",
+            "show_helpful": true,
+            "helpful_yes": 8,
+            "helpful_no": 2
+          }
+        },
+        "review_hjx6hk": {
+          "type": "review",
+          "settings": {
+            "author_name": "Freja Holm",
+            "verified_buyer": true,
+            "review_date": "1 week ago",
+            "rating": 5,
+            "review_title": "The Art of Living",
+            "review_text": "Maison Luxe has mastered the balance between utility and art. The Glass accessories catch the morning light beautifully. Packaging was eco-conscious and secure.",
+            "product_variant": "Living Essentials - Clear",
+            "show_helpful": true,
+            "helpful_yes": 31,
+            "helpful_no": 0
+          }
+        },
+        "review_jzq6DX": {
+          "type": "review",
+          "settings": {
+            "author_name": "Mats Engström",
+            "verified_buyer": true,
+            "review_date": "2 weeks ago",
+            "rating": 5,
+            "review_title": "Minimalist Dream",
+            "review_text": "I've tried many Scandinavian brands, but the 'Ash' finish here is superior. No yellow undertones, just clean, cool-toned wood that fits my living essentials perfectly.",
+            "product_variant": "Living Essentials - Ash",
+            "show_helpful": true,
+            "helpful_yes": 19,
+            "helpful_no": 0
+          }
+        },
+        "review_eF3tYq": {
+          "type": "review",
+          "settings": {
+            "author_name": "Astrid Lind",
+            "verified_buyer": true,
+            "review_date": "2 weeks ago",
+            "rating": 5,
+            "review_title": "Morning Ritual Enhanced",
+            "review_text": "The ceramic set from the Kitchen collection has a matte texture that is so satisfying to hold. It has completely transformed my coffee ritual.",
+            "product_variant": "Kitchen & Dining - Clay",
+            "show_helpful": true,
+            "helpful_yes": 12,
+            "helpful_no": 0
+          }
+        },
+        "review_UcWUYP": {
+          "type": "review",
+          "settings": {
+            "author_name": "Henrik Vestergaard",
+            "verified_buyer": true,
+            "review_date": "3 weeks ago",
+            "rating": 2,
+            "review_title": "Delayed but Divine",
+            "review_text": "The product itself (Matte Black steel) is 5-star quality, but shipping to my region took nearly three weeks. For a premium price, I expected faster logistics.",
+            "product_variant": "Home Office - Matte Black",
+            "show_helpful": true,
+            "helpful_yes": 45,
+            "helpful_no": 12
+          }
+        },
+        "review_8U6rnD": {
+          "type": "review",
+          "settings": {
+            "author_name": "Solveig Jansson",
+            "verified_buyer": true,
+            "review_date": "3 weeks ago",
+            "rating": 5,
+            "review_title": "Winter Glow Indeed",
+            "review_text": "The Seasonal Edit is always my favorite. The Winter Glow scent and vessel are breathtaking. It fills the room without being overpowering.",
+            "product_variant": "Seasonal Edit - Winter Glow",
+            "show_helpful": true,
+            "helpful_yes": 27,
+            "helpful_no": 1
+          }
+        },
+        "review_AeD69r": {
+          "type": "review",
+          "settings": {
+            "author_name": "Björn Arvidsson",
+            "verified_buyer": true,
+            "review_date": "1 month ago",
+            "rating": 5,
+            "review_title": "Solid Leather Craft",
+            "review_text": "The leather desk mat has developed a beautiful patina already. You can smell the quality the moment you open the box. Highly recommended for any serious home office.",
+            "product_variant": "Home Office - Leather",
+            "show_helpful": true,
+            "helpful_yes": 15,
+            "helpful_no": 0
+          }
+        },
+        "review_RPfzrN": {
+          "type": "review",
+          "settings": {
+            "author_name": "Maja Sundqvist",
+            "verified_buyer": false,
+            "review_date": "1 month ago",
+            "rating": 4,
+            "review_title": "Gifted Perfection",
+            "review_text": "I received the Brass candle holder as a gift. It's heavier than it looks and very stable. A true statement piece for my dining table.",
+            "product_variant": "Kitchen & Dining - Brass",
+            "show_helpful": true,
+            "helpful_yes": 6,
+            "helpful_no": 0
+          }
+        },
+        "review_rVLweh": {
+          "type": "review",
+          "settings": {
+            "author_name": "Oskar Dahl",
+            "verified_buyer": true,
+            "review_date": "1 month ago",
+            "rating": 3,
+            "review_title": "Color Variance",
+            "review_text": "I ordered the 'Sage' essentials. In natural light, it looks more like a muted grey-green than the bright sage on the site. Still lovely, but unexpected.",
+            "product_variant": "Living Essentials - Sage",
+            "show_helpful": true,
+            "helpful_yes": 38,
+            "helpful_no": 4
+          }
+        },
+        "review_gzTHVM": {
+          "type": "review",
+          "settings": {
+            "author_name": "Ingrid Foss",
+            "verified_buyer": true,
+            "review_date": "1 month ago",
+            "rating": 5,
+            "review_title": "Understated Elegance",
+            "review_text": "Maison Luxe understands that less is more. The linen sheets in Sand are breathable and get softer with every wash. My bedroom retreat is finally complete.",
+            "product_variant": "Bedroom Retreat - Sand",
+            "show_helpful": true,
+            "helpful_yes": 52,
+            "helpful_no": 2
+          }
+        },
+        "review_prrNQN": {
+          "type": "review",
+          "settings": {
+            "author_name": "Kasper Thorne",
+            "verified_buyer": true,
+            "review_date": "2 months ago",
+            "rating": 5,
+            "review_title": "Professional Edge",
+            "review_text": "Upgraded my office with the Graphite collection. The metallic finish is sophisticated and professional. This is exactly what a modern executive office needs.",
+            "product_variant": "Home Office - Graphite",
+            "show_helpful": true,
+            "helpful_yes": 9,
+            "helpful_no": 0
+          }
+        },
+        "review_66YM6U": {
+          "type": "review",
+          "settings": {
+            "author_name": "Signe Nyberg",
+            "verified_buyer": true,
+            "review_date": "2 months ago",
+            "rating": 5,
+            "review_title": "The Perfect Weight",
+            "review_text": "There is a specific joy in using well-made tools. The copper kitchen accents have a weight that speaks to their durability. Functional art at its best.",
+            "product_variant": "Kitchen & Dining - Copper",
+            "show_helpful": true,
+            "helpful_yes": 14,
+            "helpful_no": 1
+          }
+        },
+        "review_pU3d9f": {
+          "type": "review",
+          "settings": {
+            "author_name": "Erik Solberg",
+            "verified_buyer": true,
+            "review_date": "2 months ago",
+            "rating": 5,
+            "review_title": "Timeless Aesthetic",
+            "review_text": "The Oak shelving system is surprisingly easy to install and looks integrated into the wall. The grain is gorgeous and consistent.",
+            "product_variant": "Home Office - Oak",
+            "show_helpful": true,
+            "helpful_yes": 21,
+            "helpful_no": 0
+          }
+        },
+        "review_PFiA63": {
+          "type": "review",
+          "settings": {
+            "author_name": "Lovisa Ek",
+            "verified_buyer": true,
+            "review_date": "3 months ago",
+            "rating": 1,
+            "review_title": "Arrived Damaged",
+            "review_text": "My Marble board arrived cracked. I'm sure the product is great, but the shipping carrier must have been rough. Waiting for a replacement from support.",
+            "product_variant": "Kitchen & Dining - Marble",
+            "show_helpful": true,
+            "helpful_yes": 18,
+            "helpful_no": 3
+          }
+        },
+        "review_Rdrhr6": {
+          "type": "review",
+          "settings": {
+            "author_name": "Jonas Blom",
+            "verified_buyer": true,
+            "review_date": "3 months ago",
+            "rating": 5,
+            "review_title": "Worth the Investment",
+            "review_text": "Yes, it's more expensive than mass-market brands, but the difference is in the details. The seams on the silk pillowcases are nearly invisible.",
+            "product_variant": "Bedroom Retreat - Silk",
+            "show_helpful": true,
+            "helpful_yes": 41,
+            "helpful_no": 2
+          }
+        },
+        "review_EwhtDd": {
+          "type": "review",
+          "settings": {
+            "author_name": "Klara Svendsen",
+            "verified_buyer": true,
+            "review_date": "3 months ago",
+            "rating": 4,
+            "review_title": "Great Seasonal Addition",
+            "review_text": "The Autumn collection brings such a cozy warmth to the home. I wish the scent lasted a bit longer, but the aesthetic is 10/10.",
+            "product_variant": "Seasonal Edit - Autumn",
+            "show_helpful": true,
+            "helpful_yes": 7,
+            "helpful_no": 0
+          }
+        },
+        "review_NWtd3K": {
+          "type": "review",
+          "settings": {
+            "author_name": "Magnus Heiberg",
+            "verified_buyer": true,
+            "review_date": "4 months ago",
+            "rating": 5,
+            "review_title": "Steel and Soul",
+            "review_text": "The steel desk lamp is a masterpiece of industrial Scandi design. The dimming feature is smooth and the light temperature is perfect for focus.",
+            "product_variant": "Home Office - Steel",
+            "show_helpful": true,
+            "helpful_yes": 13,
+            "helpful_no": 0
+          }
+        },
+        "review_4AVcGa": {
+          "type": "review",
+          "settings": {
+            "author_name": "Ebba Lindgren",
+            "verified_buyer": true,
+            "review_date": "4 months ago",
+            "rating": 5,
+            "review_title": "Pure Serenity",
+            "review_text": "I've turned my guest room into a 'Bedroom Retreat' using exclusively Maison Luxe items. Every guest has commented on how calm the space feels.",
+            "product_variant": "Bedroom Retreat - Cream",
+            "show_helpful": true,
+            "helpful_yes": 29,
+            "helpful_no": 1
+          }
+        },
+        "review_bLaLix": {
+          "type": "review",
+          "settings": {
+            "author_name": "Axel Torkelsen",
+            "verified_buyer": true,
+            "review_date": "5 months ago",
+            "rating": 5,
+            "review_title": "Charcoal Sophistication",
+            "review_text": "The Charcoal ceramics are the perfect moody addition to my kitchen. They have a slight texture that makes them feel very organic and handmade.",
+            "product_variant": "Kitchen & Dining - Charcoal",
+            "show_helpful": true,
+            "helpful_yes": 11,
+            "helpful_no": 0
+          }
+        },
+        "review_YNgRTr": {
+          "type": "review",
+          "settings": {
+            "author_name": "Malin Grönberg",
+            "verified_buyer": true,
+            "review_date": "5 months ago",
+            "rating": 5,
+            "review_title": "Summer Vibes",
+            "review_text": "The Summer Edit brings the Scandinavian archipelago into my living room. Light, airy, and beautifully crafted. Shipping was incredibly fast.",
+            "product_variant": "Seasonal Edit - Summer",
+            "show_helpful": true,
+            "helpful_yes": 5,
+            "helpful_no": 0
+          }
+        },
+        "review_mjPqfm": {
+          "type": "review",
+          "settings": {
+            "author_name": "Gustav Iversen",
+            "verified_buyer": true,
+            "review_date": "6 months ago",
+            "rating": 5,
+            "review_title": "The Golden Standard",
+            "review_text": "The Gold accents in the Living Essentials line are not gaudy. They are a soft, brushed gold that looks incredibly expensive and tasteful.",
+            "product_variant": "Living Essentials - Gold",
+            "show_helpful": true,
+            "helpful_yes": 16,
+            "helpful_no": 1
+          }
+        },
+        "review_iyVeFA": {
+          "type": "review",
+          "settings": {
+            "author_name": "Tove Hellström",
+            "verified_buyer": true,
+            "review_date": "6 months ago",
+            "rating": 4,
+            "review_title": "Quality over Quantity",
+            "review_text": "I am slowly replacing all my home goods with pieces from here. The Silver candle snuffers are weighted and perfectly balanced.",
+            "product_variant": "Living Essentials - Silver",
+            "show_helpful": true,
+            "helpful_yes": 8,
+            "helpful_no": 0
+          }
+        },
+        "review_j7zUfN": {
+          "type": "review",
+          "settings": {
+            "author_name": "Niels Rasmussen",
+            "verified_buyer": true,
+            "review_date": "7 months ago",
+            "rating": 5,
+            "review_title": "Ironclad Quality",
+            "review_text": "The Iron trivets are heavy-duty and look like they belong in a high-end restaurant. Very happy with the Kitchen & Dining selection.",
+            "product_variant": "Kitchen & Dining - Iron",
+            "show_helpful": true,
+            "helpful_yes": 10,
+            "helpful_no": 0
+          }
+        },
+        "review_mW4TYV": {
+          "type": "review",
+          "settings": {
+            "author_name": "Elin Larsson",
+            "verified_buyer": true,
+            "review_date": "7 months ago",
+            "rating": 5,
+            "review_title": "Nature in the Home",
+            "review_text": "The Pine accessories from the Living line smell faintly of a forest and look stunning against my white walls. A beautiful natural touch.",
+            "product_variant": "Living Essentials - Pine",
+            "show_helpful": true,
+            "helpful_yes": 23,
+            "helpful_no": 2
+          }
+        },
+        "review_4iz86a": {
+          "type": "review",
+          "settings": {
+            "author_name": "Felix Sørensen",
+            "verified_buyer": true,
+            "review_date": "8 months ago",
+            "rating": 5,
+            "review_title": "Midnight Mood",
+            "review_text": "The Midnight variant is a deep, rich navy that looks incredible in low light. The quality of the finish is flawless. No streaks or bubbles.",
+            "product_variant": "Living Essentials - Midnight",
+            "show_helpful": true,
+            "helpful_yes": 14,
+            "helpful_no": 0
+          }
+        },
+        "review_p99cFj": {
+          "type": "review",
+          "settings": {
+            "author_name": "Moa Andersson",
+            "verified_buyer": true,
+            "review_date": "8 months ago",
+            "rating": 5,
+            "review_title": "Spring Awakening",
+            "review_text": "Exactly the refresh my home needed. The Spring Edit is full of light textures and optimistic design. Maison Luxe never misses the mark.",
+            "product_variant": "Seasonal Edit - Spring",
+            "show_helpful": true,
+            "helpful_yes": 6,
+            "helpful_no": 0
+          }
+        },
+        "review_UMRWQB": {
+          "type": "review",
+          "settings": {
+            "author_name": "Viggo Mortensen",
+            "verified_buyer": true,
+            "review_date": "9 months ago",
+            "rating": 5,
+            "review_title": "Executive Feel",
+            "review_text": "The Bronze accents for my home office have given it a much-needed upgrade. The material is authentic and has a lovely cool temperature.",
+            "product_variant": "Home Office - Bronze",
+            "show_helpful": true,
+            "helpful_yes": 18,
+            "helpful_no": 1
+          }
+        },
+        "review_VrL6He": {
+          "type": "review",
+          "settings": {
+            "author_name": "Ida Björk",
+            "verified_buyer": true,
+            "review_date": "9 months ago",
+            "rating": 5,
+            "review_title": "The Fall Edit",
+            "review_text": "Rich, earthy tones and cozy textures. The Fall collection is their best yet. The wood grain on the serving boards is exceptional.",
+            "product_variant": "Seasonal Edit - Fall",
+            "show_helpful": true,
+            "helpful_yes": 12,
+            "helpful_no": 0
+          }
+        },
+        "review_7qYccp": {
+          "type": "review",
+          "settings": {
+            "author_name": "Markus Henriksen",
+            "verified_buyer": true,
+            "review_date": "10 months ago",
+            "rating": 4,
+            "review_title": "Simple and Chic",
+            "review_text": "The white office accessories are clean and minimal. They help reduce visual clutter, which helps my productivity significantly.",
+            "product_variant": "Home Office - White",
+            "show_helpful": true,
+            "helpful_yes": 25,
+            "helpful_no": 3
+          }
+        },
+        "review_VGNaYr": {
+          "type": "review",
+          "settings": {
+            "author_name": "Sara Lindgren",
+            "verified_buyer": true,
+            "review_date": "10 months ago",
+            "rating": 5,
+            "review_title": "Linen Love",
+            "review_text": "The Linen variants are the highest quality I've found. They have that perfect 'crinkled' luxury look without feeling scratchy.",
+            "product_variant": "Bedroom Retreat - Linen",
+            "show_helpful": true,
+            "helpful_yes": 33,
+            "helpful_no": 0
+          }
+        },
+        "review_CM9xHy": {
+          "type": "review",
+          "settings": {
+            "author_name": "Thomas Öberg",
+            "verified_buyer": true,
+            "review_date": "11 months ago",
+            "rating": 5,
+            "review_title": "Stone Cold Class",
+            "review_text": "The stone coasters are heavy and have felt bottoms to protect the table. Small details like that make Maison Luxe stand out.",
+            "product_variant": "Living Essentials - Stone",
+            "show_helpful": true,
+            "helpful_yes": 15,
+            "helpful_no": 0
+          }
+        },
+        "review_hcbgkW": {
+          "type": "review",
+          "settings": {
+            "author_name": "Emma Gustafsson",
+            "verified_buyer": true,
+            "review_date": "11 months ago",
+            "rating": 5,
+            "review_title": "Smoke and Mirrors",
+            "review_text": "The 'Smoke' glass color is so sophisticated. It's not too dark, just a perfect translucent grey that looks amazing with white candles.",
+            "product_variant": "Living Essentials - Smoke",
+            "show_helpful": true,
+            "helpful_yes": 19,
+            "helpful_no": 1
+          }
+        },
+        "review_JWkR9k": {
+          "type": "review",
+          "settings": {
+            "author_name": "Arvid Knudsen",
+            "verified_buyer": true,
+            "review_date": "1 year ago",
+            "rating": 5,
+            "review_title": "Built to Last",
+            "review_text": "I've had the Walnut desk for a year now and it still looks brand new. The oil finish is easy to maintain and ages beautifully.",
+            "product_variant": "Home Office - Walnut",
+            "show_helpful": true,
+            "helpful_yes": 48,
+            "helpful_no": 0
+          }
+        },
+        "review_V67MWU": {
+          "type": "review",
+          "settings": {
+            "author_name": "Britt Wallin",
+            "verified_buyer": true,
+            "review_date": "1 year ago",
+            "rating": 4,
+            "review_title": "Cozy Winter",
+            "review_text": "The Winter Glow collection is a staple in our house every December. I only wish they offered a larger size for the candles.",
+            "product_variant": "Seasonal Edit - Winter Glow",
+            "show_helpful": true,
+            "helpful_yes": 14,
+            "helpful_no": 2
+          }
+        },
+        "review_4U8EbL": {
+          "type": "review",
+          "settings": {
+            "author_name": "Johan Holmgren",
+            "verified_buyer": true,
+            "review_date": "1 week ago",
+            "rating": 5,
+            "review_title": "The Benchmark of Quality",
+            "review_text": "The Oak desk tray is milled from a single piece of wood. The grain continuity is flawless. It’s expensive, but you can feel where the money went.",
+            "product_variant": "Home Office - Oak",
+            "show_helpful": true,
+            "helpful_yes": 18,
+            "helpful_no": 1
+          }
+        },
+        "review_tibene": {
+          "type": "review",
+          "settings": {
+            "author_name": "Annika Sørensen",
+            "verified_buyer": true,
+            "review_date": "2 weeks ago",
+            "rating": 5,
+            "review_title": "Breathtakingly Simple",
+            "review_text": "Maison Luxe understands whitespace. The clear glass vases are so thin yet feel durable. They disappear into the room until the light hits them.",
+            "product_variant": "Living Essentials - Clear",
+            "show_helpful": true,
+            "helpful_yes": 12,
+            "helpful_no": 0
+          }
+        },
+        "review_GXERby": {
+          "type": "review",
+          "settings": {
+            "author_name": "Mikael Lind",
+            "verified_buyer": true,
+            "review_date": "3 weeks ago",
+            "rating": 4,
+            "review_title": "Premium Feel",
+            "review_text": "The weight of the Marble serving board is impressive. It stays cool, which is perfect for hosting. Deducting one star only because the delivery box was slightly oversized for the item.",
+            "product_variant": "Kitchen & Dining - Marble",
+            "show_helpful": true,
+            "helpful_yes": 9,
+            "helpful_no": 2
+          }
+        },
+        "review_7RMXwi": {
+          "type": "review",
+          "settings": {
+            "author_name": "Linnea Ekström",
+            "verified_buyer": true,
+            "review_date": "1 month ago",
+            "rating": 5,
+            "review_title": "Softness Redefined",
+            "review_text": "I transitioned my whole bedroom retreat to the Silk collection. It’s like sleeping on a cloud. The Dove Grey is a very sophisticated, muted tone.",
+            "product_variant": "Bedroom Retreat - Dove Grey",
+            "show_helpful": true,
+            "helpful_yes": 34,
+            "helpful_no": 1
+          }
+        },
+        "review_AzFg4A": {
+          "type": "review",
+          "settings": {
+            "author_name": "Anders Vang",
+            "verified_buyer": true,
+            "review_date": "1 month ago",
+            "rating": 5,
+            "review_title": "Industrial Elegance",
+            "review_text": "The Steel collection has a matte finish that doesn't show fingerprints easily. It has modernized my office space instantly. Clean lines, zero clutter.",
+            "product_variant": "Home Office - Steel",
+            "show_helpful": true,
+            "helpful_yes": 21,
+            "helpful_no": 0
+          }
+        },
+        "review_HLtkWG": {
+          "type": "review",
+          "settings": {
+            "author_name": "Birgit Nilsson",
+            "verified_buyer": true,
+            "review_date": "1 month ago",
+            "rating": 3,
+            "review_title": "Smaller than expected",
+            "review_text": "The Clay ceramics are beautiful, but the bowls were smaller than I imagined based on the photos. Excellent for small servings, but check dimensions.",
+            "product_variant": "Kitchen & Dining - Clay",
+            "show_helpful": true,
+            "helpful_yes": 42,
+            "helpful_no": 5
+          }
+        },
+        "review_kX3Gm8": {
+          "type": "review",
+          "settings": {
+            "author_name": "Lars Jacobsen",
+            "verified_buyer": true,
+            "review_date": "2 months ago",
+            "rating": 5,
+            "review_title": "The Perfect Gift",
+            "review_text": "I bought the Brass candle set for a housewarming. The packaging was so premium I didn't even need to wrap it. It was the star of the night.",
+            "product_variant": "Living Essentials - Gold",
+            "show_helpful": true,
+            "helpful_yes": 15,
+            "helpful_no": 0
+          }
+        },
+        "review_Wm68wE": {
+          "type": "review",
+          "settings": {
+            "author_name": "Karin Heikkinen",
+            "verified_buyer": true,
+            "review_date": "2 months ago",
+            "rating": 5,
+            "review_title": "Authentic Linen",
+            "review_text": "You can tell this is authentic flax linen. It has that characteristic weight and texture that only improves with time. Worth every penny for the bedroom.",
+            "product_variant": "Bedroom Retreat - Linen",
+            "show_helpful": true,
+            "helpful_yes": 27,
+            "helpful_no": 1
+          }
+        },
+        "review_WWEkDc": {
+          "type": "review",
+          "settings": {
+            "author_name": "Sven Torp",
+            "verified_buyer": true,
+            "review_date": "3 months ago",
+            "rating": 4,
+            "review_title": "Sturdy and Sleek",
+            "review_text": "The Iron trivets are much heavier than they look. They protect my dining table while looking like sculptural art pieces when not in use.",
+            "product_variant": "Kitchen & Dining - Iron",
+            "show_helpful": true,
+            "helpful_yes": 11,
+            "helpful_no": 0
+          }
+        },
+        "review_EddrcC": {
+          "type": "review",
+          "settings": {
+            "author_name": "Maja Lund",
+            "verified_buyer": true,
+            "review_date": "3 months ago",
+            "rating": 5,
+            "review_title": "Spring in a Box",
+            "review_text": "The Spring Edit is so refreshing. The textures are light and the color palette is incredibly calming. It has breathed new life into my living room.",
+            "product_variant": "Seasonal Edit - Spring",
+            "show_helpful": true,
+            "helpful_yes": 19,
+            "helpful_no": 0
+          }
+        },
+        "review_tfTXmd": {
+          "type": "review",
+          "settings": {
+            "author_name": "Olof Gunnarsson",
+            "verified_buyer": true,
+            "review_date": "4 months ago",
+            "rating": 2,
+            "review_title": "Long Lead Time",
+            "review_text": "The Walnut desk mat is spectacular, but I had to wait 4 weeks for it to be back in stock. If you're in a rush, look elsewhere. If you want quality, wait.",
+            "product_variant": "Home Office - Walnut",
+            "show_helpful": true,
+            "helpful_yes": 56,
+            "helpful_no": 8
+          }
+        },
+        "review_wgMEQe": {
+          "type": "review",
+          "settings": {
+            "author_name": "Astrid Björklund",
+            "verified_buyer": true,
+            "review_date": "4 months ago",
+            "rating": 5,
+            "review_title": "The Smell of Luxury",
+            "review_text": "The Pine essentials give off such a subtle, natural scent. It’s not synthetic at all—it just smells like a fresh Scandinavian morning.",
+            "product_variant": "Living Essentials - Pine",
+            "show_helpful": true,
+            "helpful_yes": 23,
+            "helpful_no": 1
+          }
+        },
+        "review_UyNw8h": {
+          "type": "review",
+          "settings": {
+            "author_name": "Henrik Møller",
+            "verified_buyer": true,
+            "review_date": "5 months ago",
+            "rating": 5,
+            "review_title": "Matte Perfection",
+            "review_text": "I’m obsessed with the Matte Black accessories. They have a powdery finish that feels so premium to the touch. It makes my home office feel very curated.",
+            "product_variant": "Home Office - Matte Black",
+            "show_helpful": true,
+            "helpful_yes": 14,
+            "helpful_no": 0
+          }
+        },
+        "review_dyELMC": {
+          "type": "review",
+          "settings": {
+            "author_name": "Solveig Kristiansen",
+            "verified_buyer": true,
+            "review_date": "5 months ago",
+            "rating": 5,
+            "review_title": "Cozy Autumn",
+            "review_text": "The Autumn Edit brought such warmth to my home. The burnt orange and deep browns are rich but still fit within a minimalist aesthetic.",
+            "product_variant": "Seasonal Edit - Autumn",
+            "show_helpful": true,
+            "helpful_yes": 8,
+            "helpful_no": 0
+          }
+        },
+        "review_UhnRPD": {
+          "type": "review",
+          "settings": {
+            "author_name": "Jonas Bergqvist",
+            "verified_buyer": true,
+            "review_date": "6 months ago",
+            "rating": 5,
+            "review_title": "Exceptional Support",
+            "review_text": "The glass in my order arrived shattered, but Maison Luxe sent a replacement the next day with no questions asked. Fantastic service for a fantastic product.",
+            "product_variant": "Living Essentials - Smoke",
+            "show_helpful": true,
+            "helpful_yes": 31,
+            "helpful_no": 2
+          }
+        },
+        "review_YXkDTF": {
+          "type": "review",
+          "settings": {
+            "author_name": "Ebba Holm",
+            "verified_buyer": true,
+            "review_date": "6 months ago",
+            "rating": 4,
+            "review_title": "Tactile Stone",
+            "review_text": "The Stone coasters are very heavy and look great on a light wood table. One of them had a slight chip on the bottom, but it doesn't affect the look.",
+            "product_variant": "Kitchen & Dining - Stone",
+            "show_helpful": true,
+            "helpful_yes": 5,
+            "helpful_no": 1
+          }
+        },
+        "review_bKpJgB": {
+          "type": "review",
+          "settings": {
+            "author_name": "Axel Nielsen",
+            "verified_buyer": true,
+            "review_date": "7 months ago",
+            "rating": 5,
+            "review_title": "Woolen Warmth",
+            "review_text": "This Wool throw is the centerpiece of my bedroom retreat. It’s thick, warm, and doesn’t pill. Exactly what I needed for the winter months.",
+            "product_variant": "Bedroom Retreat - Wool",
+            "show_helpful": true,
+            "helpful_yes": 19,
+            "helpful_no": 0
+          }
+        },
+        "review_3KnXq8": {
+          "type": "review",
+          "settings": {
+            "author_name": "Lovisa Sandahl",
+            "verified_buyer": true,
+            "review_date": "7 months ago",
+            "rating": 5,
+            "review_title": "Simply Stunning",
+            "review_text": "I ordered the 'Ash' variant for my living essentials. The color is so light and airy—it makes the whole room feel larger. True Scandinavian design.",
+            "product_variant": "Living Essentials - Ash",
+            "show_helpful": true,
+            "helpful_yes": 14,
+            "helpful_no": 0
+          }
+        },
+        "review_AWtXGr": {
+          "type": "review",
+          "settings": {
+            "author_name": "Fredrik Skov",
+            "verified_buyer": true,
+            "review_date": "8 months ago",
+            "rating": 5,
+            "review_title": "Copper Craft",
+            "review_text": "The Copper kitchen accents add a warm glow to the kitchen. They are highly polished and haven't tarnished at all after several months of use.",
+            "product_variant": "Kitchen & Dining - Copper",
+            "show_helpful": true,
+            "helpful_yes": 22,
+            "helpful_no": 1
+          }
+        },
+        "review_7U4NRJ": {
+          "type": "review",
+          "settings": {
+            "author_name": "Signe Iversen",
+            "verified_buyer": true,
+            "review_date": "8 months ago",
+            "rating": 5,
+            "review_title": "Modern Classic",
+            "review_text": "The Leather desk mat in Charcoal is the perfect surface for writing. It feels firm yet supple. It has completely elevated my workspace.",
+            "product_variant": "Home Office - Leather",
+            "show_helpful": true,
+            "helpful_yes": 11,
+            "helpful_no": 0
+          }
+        },
+        "review_B87XGY": {
+          "type": "review",
+          "settings": {
+            "author_name": "Elin Blomqvist",
+            "verified_buyer": true,
+            "review_date": "9 months ago",
+            "rating": 5,
+            "review_title": "Winter Glow",
+            "review_text": "Every time I light the Winter Glow candle, it feels like a cozy cabin. The vessel itself is so beautiful I will definitely repurpose it later.",
+            "product_variant": "Seasonal Edit - Winter Glow",
+            "show_helpful": true,
+            "helpful_yes": 13,
+            "helpful_no": 0
+          }
+        },
+        "review_KJ37TM": {
+          "type": "review",
+          "settings": {
+            "author_name": "Morten Dahl",
+            "verified_buyer": true,
+            "review_date": "9 months ago",
+            "rating": 1,
+            "review_title": "Wrong Item Sent",
+            "review_text": "I ordered the Oak set but received the Walnut one instead. It's beautiful, but it doesn't match my floor. Customer service is fixing it now.",
+            "product_variant": "Home Office - Oak",
+            "show_helpful": true,
+            "helpful_yes": 28,
+            "helpful_no": 4
+          }
+        },
+        "review_T8yK78": {
+          "type": "review",
+          "settings": {
+            "author_name": "Ingrid Thomsen",
+            "verified_buyer": true,
+            "review_date": "10 months ago",
+            "rating": 5,
+            "review_title": "Sophisticated Sand",
+            "review_text": "The 'Sand' linen is the perfect neutral. It's not too yellow or too grey. It looks incredibly expensive and feels even better against the skin.",
+            "product_variant": "Bedroom Retreat - Sand",
+            "show_helpful": true,
+            "helpful_yes": 17,
+            "helpful_no": 0
+          }
+        },
+        "review_nFqQjX": {
+          "type": "review",
+          "settings": {
+            "author_name": "Kasper Ljungberg",
+            "verified_buyer": true,
+            "review_date": "10 months ago",
+            "rating": 5,
+            "review_title": "Art for the Counter",
+            "review_text": "These aren't just kitchen tools; they are conversation starters. Everyone who visits asks where I got my Marble and Iron set. Outstanding.",
+            "product_variant": "Kitchen & Dining - Marble",
+            "show_helpful": true,
+            "helpful_yes": 9,
+            "helpful_no": 0
+          }
+        },
+        "review_3PVjxx": {
+          "type": "review",
+          "settings": {
+            "author_name": "Sofia Hansen",
+            "verified_buyer": true,
+            "review_date": "11 months ago",
+            "rating": 5,
+            "review_title": "Charcoal Chic",
+            "review_text": "The Charcoal ceramics have a depth of color that is hard to capture in photos. They are matte, moody, and absolutely gorgeous.",
+            "product_variant": "Living Essentials - Charcoal",
+            "show_helpful": true,
+            "helpful_yes": 21,
+            "helpful_no": 1
+          }
+        },
+        "review_hDnxDM": {
+          "type": "review",
+          "settings": {
+            "author_name": "Lukas Wallin",
+            "verified_buyer": true,
+            "review_date": "11 months ago",
+            "rating": 4,
+            "review_title": "Graphite Greatness",
+            "review_text": "The Graphite desk organizer is very modern. It has a nice weight to it so it doesn't slide around. Just wish it had one more compartment.",
+            "product_variant": "Home Office - Graphite",
+            "show_helpful": true,
+            "helpful_yes": 6,
+            "helpful_no": 0
+          }
+        },
+        "review_JKWYHJ": {
+          "type": "review",
+          "settings": {
+            "author_name": "Hanna Ek",
+            "verified_buyer": true,
+            "review_date": "1 year ago",
+            "rating": 5,
+            "review_title": "The Only Brand I Use",
+            "review_text": "I’ve slowly filled my home with Maison Luxe. The quality across all categories—from Bedroom to Kitchen—is consistently world-class.",
+            "product_variant": "Living Essentials - Clear",
+            "show_helpful": true,
+            "helpful_yes": 45,
+            "helpful_no": 2
+          }
+        },
+        "review_fbq39X": {
+          "type": "review",
+          "settings": {
+            "author_name": "Søren Pontoppidan",
+            "verified_buyer": true,
+            "review_date": "1 year ago",
+            "rating": 5,
+            "review_title": "Executive Quality",
+            "review_text": "The Bronze accents for my home office are subtle but powerful. They have a timeless quality that won't go out of style next season.",
+            "product_variant": "Home Office - Bronze",
+            "show_helpful": true,
+            "helpful_yes": 12,
+            "helpful_no": 0
+          }
+        },
+        "review_YnD6Uk": {
+          "type": "review",
+          "settings": {
+            "author_name": "Tove Berg",
+            "verified_buyer": true,
+            "review_date": "1 year ago",
+            "rating": 5,
+            "review_title": "Pure Summer",
+            "review_text": "The Summer Edit is light, breezy, and beautiful. It perfectly captures that Nordic summer feeling that I wanted for my guest house.",
+            "product_variant": "Seasonal Edit - Summer",
+            "show_helpful": true,
+            "helpful_yes": 8,
+            "helpful_no": 0
+          }
+        },
+        "review_fRCtKm": {
+          "type": "review",
+          "settings": {
+            "author_name": "Erik Lindgren",
+            "verified_buyer": true,
+            "review_date": "1 year ago",
+            "rating": 5,
+            "review_title": "Brass Brilliance",
+            "review_text": "The Brass items are solid, not plated. You can feel the quality in the weight. They add just the right amount of luxury to the dining room.",
+            "product_variant": "Kitchen & Dining - Brass",
+            "show_helpful": true,
+            "helpful_yes": 16,
+            "helpful_no": 1
+          }
+        },
+        "review_CWHRf7": {
+          "type": "review",
+          "settings": {
+            "author_name": "Klara Svendsen",
+            "verified_buyer": true,
+            "review_date": "1 year ago",
+            "rating": 5,
+            "review_title": "The Perfect White",
+            "review_text": "It’s hard to find the right shade of white, but Maison Luxe nailed it. It’s clean and crisp without being clinical. Perfect for my office.",
+            "product_variant": "Home Office - White",
+            "show_helpful": true,
+            "helpful_yes": 22,
+            "helpful_no": 0
+          }
+        },
+        "review_FJAXqy": {
+          "type": "review",
+          "settings": {
+            "author_name": "Viggo Holm",
+            "verified_buyer": true,
+            "review_date": "1 year ago",
+            "rating": 4,
+            "review_title": "Sophisticated Sage",
+            "review_text": "The Sage essentials are very calming. The color is slightly more muted than the website photos, which I actually prefer. Very tasteful.",
+            "product_variant": "Living Essentials - Sage",
+            "show_helpful": true,
+            "helpful_yes": 9,
+            "helpful_no": 1
+          }
+        },
+        "review_JcqP3L": {
+          "type": "review",
+          "settings": {
+            "author_name": "Malin Arvidsson",
+            "verified_buyer": true,
+            "review_date": "1 year ago",
+            "rating": 5,
+            "review_title": "Silk Dreams",
+            "review_text": "I can never go back to cotton. The Silk pillowcases have improved my sleep and my skin. A true luxury that is worth the cost.",
+            "product_variant": "Bedroom Retreat - Silk",
+            "show_helpful": true,
+            "helpful_yes": 37,
+            "helpful_no": 2
+          }
+        },
+        "review_kWYYDg": {
+          "type": "review",
+          "settings": {
+            "author_name": "Gustav Persson",
+            "verified_buyer": true,
+            "review_date": "1 year ago",
+            "rating": 5,
+            "review_title": "Midnight Masterpiece",
+            "review_text": "The Midnight variant is stunningly deep. It looks incredible paired with light wood furniture. The finish is smooth and completely even.",
+            "product_variant": "Living Essentials - Midnight",
+            "show_helpful": true,
+            "helpful_yes": 14,
+            "helpful_no": 0
+          }
+        },
+        "review_TjacfH": {
+          "type": "review",
+          "settings": {
+            "author_name": "Ida Nyberg",
+            "verified_buyer": true,
+            "review_date": "1 year ago",
+            "rating": 5,
+            "review_title": "The Fall Feeling",
+            "review_text": "I love how Maison Luxe interprets the seasons. The Fall Edit isn't cheesy; it's sophisticated, earthy, and perfectly minimal.",
+            "product_variant": "Seasonal Edit - Fall",
+            "show_helpful": true,
+            "helpful_yes": 11,
+            "helpful_no": 0
+          }
+        },
+        "review_E78bgK": {
+          "type": "review",
+          "settings": {
+            "author_name": "Markus Henriksen",
+            "verified_buyer": true,
+            "review_date": "1 year ago",
+            "rating": 5,
+            "review_title": "Steel Focus",
+            "review_text": "The Steel desk lamp is the best functional piece I own. The light is focused and the design is so sharp it makes my whole desk look better.",
+            "product_variant": "Home Office - Steel",
+            "show_helpful": true,
+            "helpful_yes": 18,
+            "helpful_no": 1
+          }
+        },
+        "review_txx9bp": {
+          "type": "review",
+          "settings": {
+            "author_name": "Lars Vestergaard",
+            "verified_buyer": true,
+            "review_date": "2 days ago",
+            "rating": 5,
+            "review_title": "Heirloom Quality",
+            "review_text": "The Oak desk organizer is solid wood through and through. In an era of veneers, Maison Luxe is a breath of fresh air. This will last decades.",
+            "product_variant": "Home Office - Oak",
+            "show_helpful": true,
+            "helpful_yes": 12,
+            "helpful_no": 1
+          }
+        },
+        "review_rmfhyR": {
+          "type": "review",
+          "settings": {
+            "author_name": "Inge Sørensen",
+            "verified_buyer": true,
+            "review_date": "4 days ago",
+            "rating": 5,
+            "review_title": "Divine Texture",
+            "review_text": "The linen in the 'Sand' colorway is incredible. It has that characteristic weight that keeps you cool in summer and warm in winter. Truly premium.",
+            "product_variant": "Bedroom Retreat - Sand",
+            "show_helpful": true,
+            "helpful_yes": 8,
+            "helpful_no": 0
+          }
+        },
+        "review_dRLCrJ": {
+          "type": "review",
+          "settings": {
+            "author_name": "Morten Lindberg",
+            "verified_buyer": true,
+            "review_date": "1 week ago",
+            "rating": 4,
+            "review_title": "Minimalist Utility",
+            "review_text": "Beautiful form. The Matte Black finish is flawless. It’s a bit smaller than I imagined, but it forced me to declutter, which I actually appreciate.",
+            "product_variant": "Home Office - Matte Black",
+            "show_helpful": true,
+            "helpful_yes": 15,
+            "helpful_no": 2
+          }
+        },
+        "review_6MVmwR": {
+          "type": "review",
+          "settings": {
+            "author_name": "Solveig Bakke",
+            "verified_buyer": true,
+            "review_date": "1 week ago",
+            "rating": 5,
+            "review_title": "Kitchen Centerpiece",
+            "review_text": "The Stone mortar and pestle is so heavy it doesn't move an inch while in use. It looks like a sculpture on my countertop.",
+            "product_variant": "Kitchen & Dining - Stone",
+            "show_helpful": true,
+            "helpful_yes": 22,
+            "helpful_no": 0
+          }
+        },
+        "review_nJ649y": {
+          "type": "review",
+          "settings": {
+            "author_name": "Björn Ekström",
+            "verified_buyer": true,
+            "review_date": "2 weeks ago",
+            "rating": 5,
+            "review_title": "The Smoke Glass is Stunning",
+            "review_text": "I bought the entire Smoke set for my living room. The way they interact with candlelight is mesmerizing. Very sophisticated and moody.",
+            "product_variant": "Living Essentials - Smoke",
+            "show_helpful": true,
+            "helpful_yes": 19,
+            "helpful_no": 1
+          }
+        },
+        "review_zGct4m": {
+          "type": "review",
+          "settings": {
+            "author_name": "Maja Nygaard",
+            "verified_buyer": true,
+            "review_date": "2 weeks ago",
+            "rating": 5,
+            "review_title": "Winter Glow",
+            "review_text": "The Seasonal Edit never disappoints. The Winter Glow scent is crisp and natural, like a walk through a pine forest after snowfall.",
+            "product_variant": "Seasonal Edit - Winter Glow",
+            "show_helpful": true,
+            "helpful_yes": 11,
+            "helpful_no": 0
+          }
+        },
+        "review_KzyzK6": {
+          "type": "review",
+          "settings": {
+            "author_name": "Henrik Svendsen",
+            "verified_buyer": true,
+            "review_date": "3 weeks ago",
+            "rating": 5,
+            "review_title": "Ash Perfection",
+            "review_text": "Finding cool-toned ash wood is difficult. Usually, it's too yellow. This 'Ash' variant is perfectly neutral and fits my Scandi-style living room perfectly.",
+            "product_variant": "Living Essentials - Ash",
+            "show_helpful": true,
+            "helpful_yes": 7,
+            "helpful_no": 0
+          }
+        },
+        "review_rNUKqt": {
+          "type": "review",
+          "settings": {
+            "author_name": "Astrid Kjellberg",
+            "verified_buyer": true,
+            "review_date": "3 weeks ago",
+            "rating": 4,
+            "review_title": "Soft but Delicate",
+            "review_text": "The silk is beautiful but requires careful washing. Definitely a luxury item for those who appreciate fine materials. The Dove Grey is a dream.",
+            "product_variant": "Bedroom Retreat - Dove Grey",
+            "show_helpful": true,
+            "helpful_yes": 25,
+            "helpful_no": 3
+          }
+        },
+        "review_Qwgnwn": {
+          "type": "review",
+          "settings": {
+            "author_name": "Lukas Holm",
+            "verified_buyer": true,
+            "review_date": "1 month ago",
+            "rating": 5,
+            "review_title": "Professional Edge",
+            "review_text": "The Graphite steel organizers are the best addition to my office this year. They are sturdy, slide-resistant, and look incredibly sharp.",
+            "product_variant": "Home Office - Graphite",
+            "show_helpful": true,
+            "helpful_yes": 14,
+            "helpful_no": 0
+          }
+        },
+        "review_AGBMLQ": {
+          "type": "review",
+          "settings": {
+            "author_name": "Freja Larsson",
+            "verified_buyer": true,
+            "review_date": "1 month ago",
+            "rating": 5,
+            "review_title": "Simply Beautiful",
+            "review_text": "The clear glass carafes have a weight to the base that feels very intentional. Beautiful design that elevates a simple glass of water.",
+            "product_variant": "Living Essentials - Clear",
+            "show_helpful": true,
+            "helpful_yes": 9,
+            "helpful_no": 0
+          }
+        },
+        "review_ArrdKY": {
+          "type": "review",
+          "settings": {
+            "author_name": "Oskar Thomsen",
+            "verified_buyer": true,
+            "review_date": "1 month ago",
+            "rating": 2,
+            "review_title": "Shipping Delay",
+            "review_text": "I love the brass candle holders, but they took 18 days to arrive in Stockholm. For this price point, I expected priority shipping.",
+            "product_variant": "Kitchen & Dining - Brass",
+            "show_helpful": true,
+            "helpful_yes": 32,
+            "helpful_no": 14
+          }
+        },
+        "review_rmY7GY": {
+          "type": "review",
+          "settings": {
+            "author_name": "Signe Berg",
+            "verified_buyer": true,
+            "review_date": "2 months ago",
+            "rating": 5,
+            "review_title": "Morning Ritual",
+            "review_text": "The clay ceramics have a hand-thrown feel that makes every morning coffee feel special. The matte finish is very grounding.",
+            "product_variant": "Kitchen & Dining - Clay",
+            "show_helpful": true,
+            "helpful_yes": 18,
+            "helpful_no": 0
+          }
+        },
+        "review_cefbpp": {
+          "type": "review",
+          "settings": {
+            "author_name": "Kasper Nielsen",
+            "verified_buyer": true,
+            "review_date": "2 months ago",
+            "rating": 5,
+            "review_title": "Solid Brass",
+            "review_text": "Unlike other brands, this isn't plated. It’s solid, heavy brass that will age beautifully. You can feel the quality the moment you touch it.",
+            "product_variant": "Kitchen & Dining - Brass",
+            "show_helpful": true,
+            "helpful_yes": 13,
+            "helpful_no": 1
+          }
+        },
+        "review_7e4z3p": {
+          "type": "review",
+          "settings": {
+            "author_name": "Elin Sundqvist",
+            "verified_buyer": true,
+            "review_date": "2 months ago",
+            "rating": 5,
+            "review_title": "Sage Sanctuary",
+            "review_text": "The Sage color is so muted and peaceful. It has turned my living room into a sanctuary. Fast shipping and eco-friendly packaging too.",
+            "product_variant": "Living Essentials - Sage",
+            "show_helpful": true,
+            "helpful_yes": 21,
+            "helpful_no": 0
+          }
+        },
+        "review_xVWVM7": {
+          "type": "review",
+          "settings": {
+            "author_name": "Anders Dahl",
+            "verified_buyer": true,
+            "review_date": "3 months ago",
+            "rating": 5,
+            "review_title": "Unmatched Quality",
+            "review_text": "I’ve purchased from high-end boutiques in Copenhagen and Maison Luxe is right there with the best of them. The walnut grain is stunning.",
+            "product_variant": "Home Office - Walnut",
+            "show_helpful": true,
+            "helpful_yes": 16,
+            "helpful_no": 0
+          }
+        },
+        "review_gK3jR7": {
+          "type": "review",
+          "settings": {
+            "author_name": "Lovisa Arvidsson",
+            "verified_buyer": true,
+            "review_date": "3 months ago",
+            "rating": 5,
+            "review_title": "Woolen Bliss",
+            "review_text": "The thick wool weave is so cozy. It doesn't shed at all, which was my biggest worry. It looks like a designer piece on my bed.",
+            "product_variant": "Bedroom Retreat - Wool",
+            "show_helpful": true,
+            "helpful_yes": 27,
+            "helpful_no": 1
+          }
+        },
+        "review_PPnk47": {
+          "type": "review",
+          "settings": {
+            "author_name": "Gustav Iversen",
+            "verified_buyer": true,
+            "review_date": "4 months ago",
+            "rating": 5,
+            "review_title": "Steel and Light",
+            "review_text": "The desk lamp is a masterclass in industrial Scandi design. It’s heavy, stable, and the light quality is perfect for late-night focus.",
+            "product_variant": "Home Office - Steel",
+            "show_helpful": true,
+            "helpful_yes": 11,
+            "helpful_no": 0
+          }
+        },
+        "review_NajYVF": {
+          "type": "review",
+          "settings": {
+            "author_name": "Ida Björk",
+            "verified_buyer": true,
+            "review_date": "4 months ago",
+            "rating": 5,
+            "review_title": "The Spring Edit",
+            "review_text": "Light, airy, and full of life. The Spring collection is exactly what I needed to shake off the winter blues. The pastel tones are perfect.",
+            "product_variant": "Seasonal Edit - Spring",
+            "show_helpful": true,
+            "helpful_yes": 8,
+            "helpful_no": 0
+          }
+        },
+        "review_64U7w4": {
+          "type": "review",
+          "settings": {
+            "author_name": "Markus Henriksen",
+            "verified_buyer": true,
+            "review_date": "5 months ago",
+            "rating": 4,
+            "review_title": "Clean White",
+            "review_text": "I love the white office collection. It makes my workspace feel so much larger. I just wish the pencil holder was slightly deeper.",
+            "product_variant": "Home Office - White",
+            "show_helpful": true,
+            "helpful_yes": 14,
+            "helpful_no": 2
+          }
+        },
+        "review_mpDbxD": {
+          "type": "review",
+          "settings": {
+            "author_name": "Sara Lindgren",
+            "verified_buyer": true,
+            "review_date": "5 months ago",
+            "rating": 5,
+            "review_title": "Linen Love",
+            "review_text": "The quality of the linen is superb. It has that lived-in feel from the first wash. The 'Linen' color is the perfect off-white.",
+            "product_variant": "Bedroom Retreat - Linen",
+            "show_helpful": true,
+            "helpful_yes": 31,
+            "helpful_no": 0
+          }
+        },
+        "review_7zDcP8": {
+          "type": "review",
+          "settings": {
+            "author_name": "Thomas Öberg",
+            "verified_buyer": true,
+            "review_date": "6 months ago",
+            "rating": 5,
+            "review_title": "Stone Cold Class",
+            "review_text": "The charcoal stone accessories are heavy and well-finished. They add a great tactile element to my dining table setup.",
+            "product_variant": "Living Essentials - Stone",
+            "show_helpful": true,
+            "helpful_yes": 12,
+            "helpful_no": 0
+          }
+        },
+        "review_hXi6Wk": {
+          "type": "review",
+          "settings": {
+            "author_name": "Emma Gustafsson",
+            "verified_buyer": true,
+            "review_date": "6 months ago",
+            "rating": 3,
+            "review_title": "Packaging Issue",
+            "review_text": "The product is 5 stars, but the box arrived quite dented. Thankfully, the items were well-protected inside, but the unboxing was less than 'luxe'.",
+            "product_variant": "Living Essentials - Smoke",
+            "show_helpful": true,
+            "helpful_yes": 44,
+            "helpful_no": 6
+          }
+        },
+        "review_X8HX4h": {
+          "type": "review",
+          "settings": {
+            "author_name": "Arvid Knudsen",
+            "verified_buyer": true,
+            "review_date": "7 months ago",
+            "rating": 5,
+            "review_title": "Oak for Life",
+            "review_text": "The desk shelving has completely changed my workflow. The oak is warm and inviting. It makes sitting down to work a pleasure.",
+            "product_variant": "Home Office - Oak",
+            "show_helpful": true,
+            "helpful_yes": 19,
+            "helpful_no": 1
+          }
+        },
+        "review_tj9xrW": {
+          "type": "review",
+          "settings": {
+            "author_name": "Britt Wallin",
+            "verified_buyer": true,
+            "review_date": "7 months ago",
+            "rating": 5,
+            "review_title": "Autumn Warmth",
+            "review_text": "The earthy tones of the Fall Edit are so rich. They bring a natural warmth into the home that feels very authentic and cozy.",
+            "product_variant": "Seasonal Edit - Fall",
+            "show_helpful": true,
+            "helpful_yes": 15,
+            "helpful_no": 0
+          }
+        },
+        "review_iLPLjB": {
+          "type": "review",
+          "settings": {
+            "author_name": "Erik Lindström",
+            "verified_buyer": true,
+            "review_date": "8 months ago",
+            "rating": 5,
+            "review_title": "Midnight Navy",
+            "review_text": "The Midnight variant is almost black, but with a deep navy depth that is stunning. The ceramic glaze is flawless. Highly recommended.",
+            "product_variant": "Living Essentials - Midnight",
+            "show_helpful": true,
+            "helpful_yes": 22,
+            "helpful_no": 0
+          }
+        },
+        "review_9KjVQb": {
+          "type": "review",
+          "settings": {
+            "author_name": "Klara Svendsen",
+            "verified_buyer": true,
+            "review_date": "8 months ago",
+            "rating": 5,
+            "review_title": "Summer Archipelago",
+            "review_text": "The Summer Edit feels like a vacation in the archipelago. Light, airy fabrics and bright, clean accessories. Beautifully curated.",
+            "product_variant": "Seasonal Edit - Summer",
+            "show_helpful": true,
+            "helpful_yes": 10,
+            "helpful_no": 0
+          }
+        },
+        "review_gLwPnn": {
+          "type": "review",
+          "settings": {
+            "author_name": "Viggo Holm",
+            "verified_buyer": true,
+            "review_date": "9 months ago",
+            "rating": 5,
+            "review_title": "Bronze Beauty",
+            "review_text": "The bronze details in my home office are subtle but they add such a high-end feel. The weight and temperature of the metal are perfect.",
+            "product_variant": "Home Office - Bronze",
+            "show_helpful": true,
+            "helpful_yes": 17,
+            "helpful_no": 1
+          }
+        },
+        "review_8i7pw6": {
+          "type": "review",
+          "settings": {
+            "author_name": "Malin Arvidsson",
+            "verified_buyer": true,
+            "review_date": "9 months ago",
+            "rating": 5,
+            "review_title": "Marble Masterpiece",
+            "review_text": "The white marble with grey veining is exactly what I wanted for my kitchen. It stays cool and is incredibly easy to clean. 10/10.",
+            "product_variant": "Kitchen & Dining - Marble",
+            "show_helpful": true,
+            "helpful_yes": 13,
+            "helpful_no": 0
+          }
+        },
+        "review_jxjagb": {
+          "type": "review",
+          "settings": {
+            "author_name": "Gustav Persson",
+            "verified_buyer": true,
+            "review_date": "10 months ago",
+            "rating": 5,
+            "review_title": "Leather Luxury",
+            "review_text": "The leather mat is so much better than those plastic ones. It feels premium under my hands and is the perfect surface for my laptop.",
+            "product_variant": "Home Office - Leather",
+            "show_helpful": true,
+            "helpful_yes": 28,
+            "helpful_no": 2
+          }
+        },
+        "review_jq6yMH": {
+          "type": "review",
+          "settings": {
+            "author_name": "Ida Nyberg",
+            "verified_buyer": true,
+            "review_date": "10 months ago",
+            "rating": 5,
+            "review_title": "Pine Fresh",
+            "review_text": "The pine wood accessories bring a touch of the forest into my living room. The grain is beautiful and the light color is very modern.",
+            "product_variant": "Living Essentials - Pine",
+            "show_helpful": true,
+            "helpful_yes": 11,
+            "helpful_no": 0
+          }
+        },
+        "review_NpFCdU": {
+          "type": "review",
+          "settings": {
+            "author_name": "Markus Henriksen",
+            "verified_buyer": true,
+            "review_date": "11 months ago",
+            "rating": 5,
+            "review_title": "Silver Sophistication",
+            "review_text": "The silver accents in the living collection are so elegant. They aren't shiny or cheap-looking; they have a beautiful brushed finish.",
+            "product_variant": "Living Essentials - Silver",
+            "show_helpful": true,
+            "helpful_yes": 18,
+            "helpful_no": 0
+          }
+        },
+        "review_WHnQXh": {
+          "type": "review",
+          "settings": {
+            "author_name": "Tove Berg",
+            "verified_buyer": true,
+            "review_date": "11 months ago",
+            "rating": 5,
+            "review_title": "Silk Sanctuary",
+            "review_text": "The silk collection has turned my bedroom into a 5-star hotel room. The quality of the fabric is the best I've ever experienced.",
+            "product_variant": "Bedroom Retreat - Silk",
+            "show_helpful": true,
+            "helpful_yes": 37,
+            "helpful_no": 1
+          }
+        },
+        "review_aR6HfT": {
+          "type": "review",
+          "settings": {
+            "author_name": "Erik Lindgren",
+            "verified_buyer": true,
+            "review_date": "1 year ago",
+            "rating": 5,
+            "review_title": "Iron and Stone",
+            "review_text": "The kitchen set is incredibly durable. After a year of daily use, it still looks as good as the day I bought it. Exceptional craftsmanship.",
+            "product_variant": "Kitchen & Dining - Iron",
+            "show_helpful": true,
+            "helpful_yes": 25,
+            "helpful_no": 0
+          }
+        },
+        "review_EG7jt3": {
+          "type": "review",
+          "settings": {
+            "author_name": "Klara Svendsen",
+            "verified_buyer": true,
+            "review_date": "1 year ago",
+            "rating": 4,
+            "review_title": "Great Quality",
+            "review_text": "Everything I’ve bought from Maison Luxe has been high quality. The clear glass items are my favorite—so simple and so beautiful.",
+            "product_variant": "Living Essentials - Clear",
+            "show_helpful": true,
+            "helpful_yes": 14,
+            "helpful_no": 1
+          }
+        },
+        "review_QQPYC6": {
+          "type": "review",
+          "settings": {
+            "author_name": "Viggo Holm",
+            "verified_buyer": true,
+            "review_date": "1 year ago",
+            "rating": 5,
+            "review_title": "Copper Kitchen",
+            "review_text": "The copper accents have aged beautifully. They have a slight patina now that makes them look even more expensive and authentic.",
+            "product_variant": "Kitchen & Dining - Copper",
+            "show_helpful": true,
+            "helpful_yes": 21,
+            "helpful_no": 0
+          }
+        },
+        "review_b4xjf9": {
+          "type": "review",
+          "settings": {
+            "author_name": "Malin Arvidsson",
+            "verified_buyer": true,
+            "review_date": "1 year ago",
+            "rating": 5,
+            "review_title": "Winter Magic",
+            "review_text": "The Winter Glow collection is the only way I get through the dark months. It creates such a beautiful atmosphere in our living room.",
+            "product_variant": "Seasonal Edit - Winter Glow",
+            "show_helpful": true,
+            "helpful_yes": 33,
+            "helpful_no": 2
+          }
+        }
+      },
+      "block_order": [
+        "review_kbnJJQ",
+        "review_BrWrN3",
+        "review_a3EC9M",
+        "review_hjx6hk",
+        "review_jzq6DX",
+        "review_eF3tYq",
+        "review_UcWUYP",
+        "review_8U6rnD",
+        "review_AeD69r",
+        "review_RPfzrN",
+        "review_rVLweh",
+        "review_gzTHVM",
+        "review_prrNQN",
+        "review_66YM6U",
+        "review_pU3d9f",
+        "review_PFiA63",
+        "review_Rdrhr6",
+        "review_EwhtDd",
+        "review_NWtd3K",
+        "review_4AVcGa",
+        "review_bLaLix",
+        "review_YNgRTr",
+        "review_mjPqfm",
+        "review_iyVeFA",
+        "review_j7zUfN",
+        "review_mW4TYV",
+        "review_4iz86a",
+        "review_p99cFj",
+        "review_UMRWQB",
+        "review_VrL6He",
+        "review_7qYccp",
+        "review_VGNaYr",
+        "review_CM9xHy",
+        "review_hcbgkW",
+        "review_JWkR9k",
+        "review_V67MWU",
+        "review_4U8EbL",
+        "review_tibene",
+        "review_GXERby",
+        "review_7RMXwi",
+        "review_AzFg4A",
+        "review_HLtkWG",
+        "review_kX3Gm8",
+        "review_Wm68wE",
+        "review_WWEkDc",
+        "review_EddrcC",
+        "review_tfTXmd",
+        "review_wgMEQe",
+        "review_UyNw8h",
+        "review_dyELMC",
+        "review_UhnRPD",
+        "review_YXkDTF",
+        "review_bKpJgB",
+        "review_3KnXq8",
+        "review_AWtXGr",
+        "review_7U4NRJ",
+        "review_B87XGY",
+        "review_KJ37TM",
+        "review_T8yK78",
+        "review_nFqQjX",
+        "review_3PVjxx",
+        "review_hDnxDM",
+        "review_JKWYHJ",
+        "review_fbq39X",
+        "review_YnD6Uk",
+        "review_fRCtKm",
+        "review_CWHRf7",
+        "review_FJAXqy",
+        "review_JcqP3L",
+        "review_kWYYDg",
+        "review_TjacfH",
+        "review_E78bgK",
+        "review_txx9bp",
+        "review_rmfhyR",
+        "review_dRLCrJ",
+        "review_6MVmwR",
+        "review_nJ649y",
+        "review_zGct4m",
+        "review_KzyzK6",
+        "review_rNUKqt",
+        "review_Qwgnwn",
+        "review_AGBMLQ",
+        "review_ArrdKY",
+        "review_rmY7GY",
+        "review_cefbpp",
+        "review_7e4z3p",
+        "review_xVWVM7",
+        "review_gK3jR7",
+        "review_PPnk47",
+        "review_NajYVF",
+        "review_64U7w4",
+        "review_mpDbxD",
+        "review_7zDcP8",
+        "review_hXi6Wk",
+        "review_X8HX4h",
+        "review_tj9xrW",
+        "review_iLPLjB",
+        "review_9KjVQb",
+        "review_gLwPnn",
+        "review_8i7pw6",
+        "review_jxjagb",
+        "review_jq6yMH",
+        "review_NpFCdU",
+        "review_WHnQXh",
+        "review_aR6HfT",
+        "review_EG7jt3",
+        "review_QQPYC6",
+        "review_b4xjf9"
+      ],
+      "name": "Product Reviews",
+      "settings": {
+        "show_heading": true,
+        "heading": "Customer Reviews",
+        "average_rating": "4.6",
+        "total_reviews": 42,
+        "star_5": 75,
+        "star_4": 15,
+        "star_3": 5,
+        "star_2": 3,
+        "star_1": 2,
+        "show_write_review": true,
+        "write_review_text": "WRITE A REVIEW",
+        "show_media_filter": true,
+        "show_load_more": true,
+        "load_more_text": "Load More Reviews",
+        "padding_top": 80,
+        "padding_bottom": 80
+      }
+    }
+  },
+  "order": [
+    "main",
+    "velocity_marquee_pUAdiq",
+    "icon_with_text_WMhttC",
+    "product_poster_mxMyD3",
+    "product_poster_jebiEm",
+    "product_poster_CXGpne",
+    "related-products",
+    "product_reviews_4gxfAt"
+  ]
+}

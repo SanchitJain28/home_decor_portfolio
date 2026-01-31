@@ -1,0 +1,132 @@
+.hero-banner {
+  padding: 2rem 1.5rem;
+  min-height: 50vh;
+  max-height: 50vh;
+  display: flex;
+  align-items: center;
+}
+
+.hero-banner__container {
+  max-width: 1400px;
+  margin: 0 auto;
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  align-items: center;
+  height: 100%;
+}
+
+@media (min-width: 768px) {
+  .hero-banner__container {
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+  }
+}
+
+.hero-banner--image-left .hero-banner__container {
+  direction: ltr;
+}
+
+.hero-banner--image-left .hero-banner__content {
+  order: 2;
+}
+
+.hero-banner--image-left .hero-banner__image {
+  order: 1;
+}
+
+.hero-banner--image-right .hero-banner__content {
+  order: 1;
+}
+
+.hero-banner--image-right .hero-banner__image {
+  order: 2;
+}
+
+.hero-banner__content {
+  max-width: 550px;
+  margin: 0 auto;
+  padding: 0px 25px;
+}
+
+.hero-banner__heading {
+  font-size: clamp(5rem, 4vw, 2.5rem);
+  font-weight: 400;
+  line-height: 0.9;
+  margin: 0 0 1rem;
+  letter-spacing: -3px;
+}
+
+.hero-banner__subheading {
+  font-size: clamp(2.5rem, 1.5vw, 1rem);
+  line-height: 0.9;
+  margin: 2.5rem 0px;
+  font-weight: 400;
+  letter-spacing: 0.5px;
+}
+
+.hero-banner__cta {
+  display: inline-block;
+  padding: 0.75rem 2rem;
+  text-decoration: none;
+  font-size: 2rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  border-radius: 32px;
+  transition: all 0.3s ease;
+  border: 1px solid;
+  margin: 11px -1px;
+}
+
+.hero-banner__cta:focus-visible {
+  outline: 2px solid #c3ff87;
+  outline-offset: 2px;
+}
+
+.hero-banner__image {
+  position: relative;
+  overflow: hidden;
+  border-radius: 4px;
+  height: 100%;
+  max-height: 40vh;
+}
+
+.hero-banner__image img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.hero-banner__placeholder {
+  width: 100%;
+  height: 100%;
+  fill: #dde6c8;
+}
+
+@media (max-width: 767px) {
+  .hero-banner {
+    padding: 2rem 1rem;
+    min-height: auto;
+    max-height: none;
+  }
+
+  .hero-banner__container {
+    gap: 1.5rem;
+  }
+
+  .hero-banner--image-left .hero-banner__content,
+  .hero-banner--image-right .hero-banner__content {
+    order: 2;
+  }
+
+  .hero-banner--image-left .hero-banner__image,
+  .hero-banner--image-right .hero-banner__image {
+    order: 1;
+  }
+
+  .hero-banner__image {
+    max-height: 300px;
+  }
+}

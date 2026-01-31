@@ -1,0 +1,90 @@
+{{ 'velocity-marquee.css' | asset_url | stylesheet_tag }}
+<script src="{{ 'velocity-marquee.js' | asset_url }}" defer="defer"></script>
+
+<div
+  class="velocity-marquee-wrapper"
+  data-height="{{ section.settings.section_height }}"
+  data-bg="{{ section.settings.bg_color }}"
+  data-color="{{ section.settings.text_color }}"
+  data-fontsize="{{ section.settings.font_size_desktop }}"
+  data-fontsizemobile="{{ section.settings.font_size_mobile }}">
+  <div class="velocity-marquee" data-speed="{{ section.settings.base_speed }}">
+    <div class="marquee-rail">
+      {% for i in (1..8) %}
+        <h2 class="marquee-text">{{ section.settings.marquee_text }}</h2>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+
+{% schema %}
+  {
+    "name": "Velocity Marquee",
+    "tag": "section",
+    "class": "section-velocity-marquee",
+    "settings": [
+      {
+        "type": "text",
+        "id": "marquee_text",
+        "label": "Marquee Text",
+        "default": "Scandinavian Luxury • Timeless Design • Curated Living •"
+      },
+      {
+        "type": "range",
+        "id": "section_height",
+        "label": "Section Height (vh)",
+        "min": 20,
+        "max": 100,
+        "step": 5,
+        "default": 40,
+        "unit": "vh"
+      },
+      {
+        "type": "color",
+        "id": "bg_color",
+        "label": "Background Color",
+        "default": "#004B1A"
+      },
+      {
+        "type": "color",
+        "id": "text_color",
+        "label": "Text Color",
+        "default": "#FAFFF5"
+      },
+      {
+        "type": "range",
+        "id": "font_size_desktop",
+        "label": "Font Size Desktop (px)",
+        "min": 40,
+        "max": 180,
+        "step": 10,
+        "default": 100,
+        "unit": "px"
+      },
+      {
+        "type": "range",
+        "id": "font_size_mobile",
+        "label": "Font Size Mobile (px)",
+        "min": 24,
+        "max": 80,
+        "step": 4,
+        "default": 48,
+        "unit": "px"
+      },
+      {
+        "type": "range",
+        "id": "base_speed",
+        "label": "Base Speed",
+        "min": 1,
+        "max": 10,
+        "step": 1,
+        "default": 3
+      }
+    ],
+    "presets": [
+      {
+        "name": "Velocity Marquee"
+      }
+    ]
+  }
+{% endschema %}

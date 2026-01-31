@@ -1,0 +1,252 @@
+{{ 'footer-luxury.css' | asset_url | stylesheet_tag }}
+
+{%- style -%}
+  .footer-luxury {
+    margin-top: {{ section.settings.margin_top | times: 0.75 | round: 0 }}px;
+  }
+
+  .section-{{ section.id }}-padding {
+    padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+    padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+  }
+
+  @media screen and (min-width: 750px) {
+    .footer-luxury {
+      margin-top: {{ section.settings.margin_top }}px;
+    }
+
+    .section-{{ section.id }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+{%- endstyle -%}
+
+<footer class="footer-luxury section-{{ section.id }}-padding">
+  <div class="footer-luxury__container page-width">
+    <div class="footer-luxury__top">
+      <div class="footer-luxury__brand">
+        {%- if section.settings.logo != blank -%}
+          <img 
+            src="{{ section.settings.logo | image_url: width: 120 }}" 
+            alt="{{ shop.name }}"
+            class="footer-luxury__logo"
+            loading="lazy"
+            width="60"
+            height="60"
+          >
+        {%- else -%}
+          <div class="footer-luxury__logo-placeholder">
+            <svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="30" cy="30" r="28" fill="none" stroke="currentColor" stroke-width="2"/>
+              <text x="50%" y="50%" text-anchor="middle" dy=".35em" font-size="20" fill="currentColor">{{ shop.name | slice: 0 }}</text>
+            </svg>
+          </div>
+        {%- endif -%}
+      </div>
+
+      <div class="footer-luxury__links">
+        <div class="footer-luxury__column">
+          <h3 class="footer-luxury__heading">Collections</h3>
+          <ul class="footer-luxury__menu">
+            {%- for collection in collections -%}
+              {%- unless collection.handle == 'frontpage' -%}
+                <li>
+                  <a href="{{ collection.url }}" class="footer-luxury__link">
+                    {{ collection.title }}
+                  </a>
+                </li>
+              {%- endunless -%}
+            {%- endfor -%}
+          </ul>
+        </div>
+
+        <div class="footer-luxury__column">
+          <h3 class="footer-luxury__heading">Shop</h3>
+          <ul class="footer-luxury__menu">
+            <li><a href="/collections/all" class="footer-luxury__link">All Products</a></li>
+            <li><a href="/collections/seasonal-edit" class="footer-luxury__link">Seasonal Edit</a></li>
+            <li><a href="/collections/home-office" class="footer-luxury__link">Home Office</a></li>
+            <li><a href="/collections/bedroom-retreat" class="footer-luxury__link">Bedroom Retreat</a></li>
+            <li><a href="/collections/living-essentials" class="footer-luxury__link">Living Essentials</a></li>
+            <li><a href="/collections/kitchen-dining" class="footer-luxury__link">Kitchen & Dining</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-luxury__column">
+          <h3 class="footer-luxury__heading">Customer Care</h3>
+          <ul class="footer-luxury__menu">
+            <li><a href="/pages/store-locator" class="footer-luxury__link">Store Locator</a></li>
+            <li><a href="/pages/faq" class="footer-luxury__link">FAQ</a></li>
+            <li><a href="/pages/contact-us" class="footer-luxury__link">Contact Us</a></li>
+            <li><a href="/pages/warranty" class="footer-luxury__link">Warranty</a></li>
+            <li><a href="/pages/wholesale" class="footer-luxury__link">Wholesale</a></li>
+            <li><a href="/pages/affiliate" class="footer-luxury__link">Affiliate</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-luxury__column">
+          <h3 class="footer-luxury__heading">About</h3>
+          <ul class="footer-luxury__menu">
+            <li><a href="/pages/about-us" class="footer-luxury__link">Our Story</a></li>
+            <li><a href="/pages/impact" class="footer-luxury__link">Impact</a></li>
+            <li><a href="/pages/sustainability" class="footer-luxury__link">Sustainability</a></li>
+            <li><a href="/pages/journal" class="footer-luxury__link">Journal</a></li>
+            <li><a href="/pages/careers" class="footer-luxury__link">Careers</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-luxury__column footer-luxury__newsletter">
+          <h3 class="footer-luxury__heading">{{ section.settings.newsletter_heading }}</h3>
+          {%- form 'customer', class: 'footer-luxury__newsletter-form' -%}
+            <input type="hidden" name="contact[tags]" value="newsletter">
+            <div class="footer-luxury__input-wrapper">
+              <input
+                type="email"
+                name="contact[email]"
+                class="footer-luxury__input"
+                placeholder="{{ section.settings.newsletter_placeholder }}"
+                required
+              >
+              <button type="submit" class="footer-luxury__submit">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                  <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+            </div>
+          {%- endform -%}
+
+          {%- if section.settings.show_social -%}
+            <div class="footer-luxury__social">
+              {%- if settings.social_instagram_link != blank -%}
+                <a href="{{ settings.social_instagram_link }}" class="footer-luxury__social-link" target="_blank" rel="noopener">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path d="M17 2H7C4.23858 2 2 4.23858 2 7V17C2 19.7614 4.23858 22 7 22H17C19.7614 22 22 19.7614 22 17V7C22 4.23858 19.7614 2 17 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M16 11.37C16.1234 12.2022 15.9813 13.0522 15.5938 13.799C15.2063 14.5458 14.5931 15.1514 13.8416 15.5297C13.0901 15.9079 12.2384 16.0396 11.4078 15.9059C10.5771 15.7723 9.80976 15.3801 9.21484 14.7852C8.61992 14.1902 8.22773 13.4229 8.09407 12.5922C7.9604 11.7615 8.09207 10.9099 8.47033 10.1584C8.84859 9.40685 9.45419 8.79374 10.201 8.40624C10.9478 8.01874 11.7978 7.87658 12.63 8C13.4789 8.12588 14.2649 8.52146 14.8717 9.1283C15.4785 9.73515 15.8741 10.5211 16 11.37Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M17.5 6.5H17.51" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </a>
+              {%- endif -%}
+              {%- if settings.social_facebook_link != blank -%}
+                <a href="{{ settings.social_facebook_link }}" class="footer-luxury__social-link" target="_blank" rel="noopener">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path d="M18 2H15C13.6739 2 12.4021 2.52678 11.4645 3.46447C10.5268 4.40215 10 5.67392 10 7V10H7V14H10V22H14V14H17L18 10H14V7C14 6.73478 14.1054 6.48043 14.2929 6.29289C14.4804 6.10536 14.7348 6 15 6H18V2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </a>
+              {%- endif -%}
+              {%- if settings.social_tiktok_link != blank -%}
+                <a href="{{ settings.social_tiktok_link }}" class="footer-luxury__social-link" target="_blank" rel="noopener">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path d="M9 12C9 13.6569 10.3431 15 12 15C13.6569 15 15 13.6569 15 12V3C15 3 16 5 19 5V8C19 8 17 8.5 16 8V12C16 14.2091 14.2091 16 12 16C9.79086 16 8 14.2091 8 12C8 9.79086 9.79086 8 12 8V11C10.8954 11 10 11.8954 10 13C10 14.1046 10.8954 15 12 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </a>
+              {%- endif -%}
+            </div>
+          {%- endif -%}
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-luxury__bottom">
+      <div class="footer-luxury__bottom-content">
+        <div class="footer-luxury__copyright">
+          <p>{{ section.settings.copyright_text }}</p>
+        </div>
+        {%- if section.settings.show_policies -%}
+          <ul class="footer-luxury__policies">
+            <li><a href="/pages/terms-conditions" class="footer-luxury__policy-link">Terms & Conditions</a></li>
+            <li><a href="/policies/privacy-policy" class="footer-luxury__policy-link">Privacy Policy</a></li>
+            <li><a href="/pages/accessibility" class="footer-luxury__policy-link">Accessibility</a></li>
+            <li><a href="/pages/safety" class="footer-luxury__policy-link">Safety</a></li>
+          </ul>
+        {%- endif -%}
+      </div>
+    </div>
+  </div>
+</footer>
+
+{% schema %}
+{
+  "name": "Luxury Footer",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "logo",
+      "label": "Logo"
+    },
+    {
+      "type": "range",
+      "id": "margin_top",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Margin top",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Padding top",
+      "default": 80
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Padding bottom",
+      "default": 40
+    },
+    {
+      "type": "header",
+      "content": "Newsletter"
+    },
+    {
+      "type": "text",
+      "id": "newsletter_heading",
+      "label": "Heading",
+      "default": "Inspiration in your inbox"
+    },
+    {
+      "type": "text",
+      "id": "newsletter_placeholder",
+      "label": "Email placeholder",
+      "default": "Enter your email"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_social",
+      "label": "Show social icons",
+      "default": true
+    },
+    {
+      "type": "header",
+      "content": "Bottom"
+    },
+    {
+      "type": "text",
+      "id": "copyright_text",
+      "label": "Copyright text",
+      "default": "CHARACTER COPYRIGHT 2026"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_policies",
+      "label": "Show policy links",
+      "default": true
+    }
+  ],
+  "presets": [
+    {
+      "name": "Luxury Footer"
+    }
+  ]
+}
+{% endschema %}

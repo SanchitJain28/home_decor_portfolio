@@ -1,0 +1,167 @@
+<script src="{{ 'bestsellers.js' | asset_url }}" defer></script>
+{{ 'bestsellers.css' | asset_url | stylesheet_tag }}
+
+{%- comment -%} make a div with the class best-sellers{%- endcomment -%}
+<div class="bestsellers" data-section-id="{{ section.id }}">
+  {%- comment -%}make a container{%- endcomment -%}
+  <div class="bestsellers__container page-width">
+    {%- comment -%}if there is a heading then show , if section.settings.heading!== blank{%- endcomment -%}
+    {% if section.settings.heading != blank %}
+      <h2 class="bestsellers__heading">{{ section.settings.heading }}</h2>
+    {% endif %}
+
+    {%- comment -%}container with the carousel{%- endcomment -%}
+    <div class="bestsellers__carousel" data-bestsellers-carousel>
+      <div class="bestsellers__track" data-carousel-track>
+        {%- comment -%}run a for loop for all the best-sellers products , and then just render the card-product{%- endcomment -%}
+        {% for product in collections.best-sellers.products limit: section.settings.products_to_show %}
+          <div class="bestsellers__slide">
+            {% render 'card-product'
+              , card_product: product
+              , media_aspect_ratio: section.settings.image_ratio
+              , image_shape: section.settings.image_shape
+              , lazy_load: true
+              , show_secondary_image: section.settings.show_secondary_image
+              , show_vendor: section.settings.show_vendor
+              , show_rating: section.settings.show_rating
+              , section_id: section.id
+              , quick_add: section.settings.quick_add
+            %}
+          </div>
+        {% endfor %}
+      </div>
+    </div>
+
+    <div class="bestsellers__scrollbar" data-scrollbar>
+      <div class="bestsellers__scrollbar-thumb" data-scrollbar-thumb></div>
+    </div>
+  </div>
+</div>
+
+{% schema %}
+  {
+    "name": "Best Sellers",
+    "tag": "section",
+    "class": "section-bestsellers",
+    "settings": [
+      {
+        "type": "text",
+        "id": "heading",
+        "label": "Heading",
+        "default": "Best Sellers"
+      },
+      {
+        "type": "range",
+        "id": "products_to_show",
+        "min": 4,
+        "max": 12,
+        "step": 1,
+        "default": 8,
+        "label": "Products to show"
+      },
+      {
+        "type": "select",
+        "id": "image_ratio",
+        "label": "Image ratio",
+        "options": [
+          {
+            "value": "adapt",
+            "label": "Adapt to image"
+          },
+          {
+            "value": "portrait",
+            "label": "Portrait"
+          },
+          {
+            "value": "square",
+            "label": "Square"
+          }
+        ],
+        "default": "portrait"
+      },
+      {
+        "type": "select",
+        "id": "image_shape",
+        "label": "Image shape",
+        "options": [
+          {
+            "value": "default",
+            "label": "Default"
+          },
+          {
+            "value": "arch",
+            "label": "Arch"
+          },
+          {
+            "value": "blob",
+            "label": "Blob"
+          },
+          {
+            "value": "chevronleft",
+            "label": "Chevron left"
+          },
+          {
+            "value": "chevronright",
+            "label": "Chevron right"
+          },
+          {
+            "value": "diamond",
+            "label": "Diamond"
+          },
+          {
+            "value": "parallelogram",
+            "label": "Parallelogram"
+          },
+          {
+            "value": "round",
+            "label": "Round"
+          }
+        ],
+        "default": "default"
+      },
+      {
+        "type": "checkbox",
+        "id": "show_secondary_image",
+        "default": false,
+        "label": "Show secondary image on hover"
+      },
+      {
+        "type": "checkbox",
+        "id": "show_vendor",
+        "default": false,
+        "label": "Show vendor"
+      },
+      {
+        "type": "checkbox",
+        "id": "show_rating",
+        "default": false,
+        "label": "Show product rating"
+      },
+      {
+        "type": "select",
+        "id": "quick_add",
+        "default": "none",
+        "label": "Quick add button",
+        "options": [
+          {
+            "value": "none",
+            "label": "None"
+          },
+          {
+            "value": "standard",
+            "label": "Standard"
+          },
+          {
+            "value": "bulk",
+            "label": "Bulk"
+          }
+        ]
+      }
+    ],
+    "presets": [
+      {
+        "name": "Best Sellers"
+      }
+    ]
+  }
+{% endschema %}
